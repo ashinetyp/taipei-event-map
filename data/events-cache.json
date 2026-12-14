@@ -2,54 +2,6 @@
   "events": [
     {
       "id": "culture-0",
-      "title": "2026風動室內樂團《無限》宮崎駿動畫音樂精選",
-      "category": "演出",
-      "district": "士林區",
-      "location": "臺北表演藝術中心 大劇院",
-      "address": "臺北市士林區劍潭路1號",
-      "lat": 25.0847069488325,
-      "lng": 121.524399267913,
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "description": "",
-      "fee": "付費",
-      "url": "",
-      "source": "culture.tw"
-    },
-    {
-      "id": "culture-1",
-      "title": "2026風動室內樂團《無限》ACG電玩動漫音樂會",
-      "category": "演出",
-      "district": "士林區",
-      "location": "臺北表演藝術中心 大劇院",
-      "address": "臺北市士林區劍潭路1號",
-      "lat": 25.0847069488325,
-      "lng": 121.524399267913,
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "description": "",
-      "fee": "付費",
-      "url": "",
-      "source": "culture.tw"
-    },
-    {
-      "id": "culture-2",
-      "title": "巴洛克獨奏家樂團《倫敦巴赫》",
-      "category": "演出",
-      "district": "信義區",
-      "location": "誠品表演廳",
-      "address": "臺北市信義區菸廠路88號B1",
-      "lat": 25.04475517961833,
-      "lng": 121.56143652677528,
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "description": "",
-      "fee": "付費",
-      "url": "",
-      "source": "culture.tw"
-    },
-    {
-      "id": "culture-3",
       "title": "狂美《宮崎駿動畫配樂II》交響音樂會-2026暖心巡演",
       "category": "演出",
       "district": "士林區",
@@ -65,7 +17,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-4",
+      "id": "culture-1",
       "title": "【2026 TSO 室內沙龍】中聲紀事",
       "category": "演出",
       "district": "中正區",
@@ -81,7 +33,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-5",
+      "id": "culture-2",
       "title": "【2026 TSO 室內沙龍】交織的語言：歐洲室內樂的對話",
       "category": "演出",
       "district": "中正區",
@@ -97,7 +49,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-6",
+      "id": "culture-3",
       "title": "十方樂集30週年特別企劃：系列音樂會&講座",
       "category": "演出",
       "district": "大同區",
@@ -113,7 +65,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-7",
+      "id": "culture-4",
       "title": "聽聽 彈談XX～至尊巴赫「舞韻」",
       "category": "演出",
       "district": "中正區",
@@ -129,7 +81,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-8",
+      "id": "culture-5",
       "title": "力晶2026藝文饗宴 — HIMARI 小提琴獨奏會",
       "category": "演出",
       "district": "中正區",
@@ -145,7 +97,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-9",
+      "id": "culture-6",
       "title": "《溯音．續章》許常惠逝世二十五週年紀念音樂會",
       "category": "演出",
       "district": "中正區",
@@ -161,7 +113,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-10",
+      "id": "culture-7",
       "title": "富邦世紀音樂盛宴：NSO歲末饗宴《法蘭西群星》",
       "category": "演出",
       "district": "中正區",
@@ -177,7 +129,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-11",
+      "id": "culture-8",
       "title": "《一千零一夜》博雷科、諏訪內晶子與NSO",
       "category": "演出",
       "district": "中正區",
@@ -193,7 +145,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-12",
+      "id": "culture-9",
       "title": "力晶2027藝文饗宴－NSO黃俊文與好朋友們《舞韻世代》",
       "category": "演出",
       "district": "中正區",
@@ -209,7 +161,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-13",
+      "id": "culture-10",
       "title": "NSO ✕ 麗寶彩雲室內樂系列 II《樂響四十．交織的歲月》",
       "category": "演出",
       "district": "中正區",
@@ -225,7 +177,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-14",
+      "id": "culture-11",
       "title": "富邦世紀音樂盛宴：NSO歲末饗宴《璀璨維也納》",
       "category": "演出",
       "district": "中正區",
@@ -241,7 +193,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-15",
+      "id": "culture-12",
       "title": "力晶2027藝文饗宴－NSO黃俊文與好朋友們《傳承．蕭斯塔科維契透視》",
       "category": "演出",
       "district": "中正區",
@@ -257,7 +209,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-16",
+      "id": "culture-13",
       "title": "力晶2027藝文饗宴－NSO黃俊文與好朋友們《浪漫迴廊》",
       "category": "演出",
       "district": "中正區",
@@ -273,7 +225,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-17",
+      "id": "culture-14",
       "title": "饗樂三重奏《秋光．樂想》",
       "category": "演出",
       "district": "中正區",
@@ -289,7 +241,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-18",
+      "id": "culture-15",
       "title": "NTSO水藍，庄司紗矢香與國臺交",
       "category": "演出",
       "district": "中正區",
@@ -305,7 +257,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-19",
+      "id": "culture-16",
       "title": "NTSO貝多芬鋼琴協奏曲全集II—水藍，白建宇與國臺交",
       "category": "演出",
       "district": "中正區",
@@ -321,7 +273,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-20",
+      "id": "culture-17",
       "title": "【2026 TSO 特別企劃】國王歌手與TSO的聖誕音樂會",
       "category": "演出",
       "district": "中正區",
@@ -337,7 +289,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-21",
+      "id": "culture-18",
       "title": "【TCO】音緣－吳大江作品音樂會",
       "category": "演出",
       "district": "中正區",
@@ -353,7 +305,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-22",
+      "id": "culture-19",
       "title": "樂韻飛揚—郭勇德 & TCO",
       "category": "演出",
       "district": "中正區",
@@ -369,7 +321,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-23",
+      "id": "culture-20",
       "title": "無界．旅人Ⅵ —莊東杰 & TCO",
       "category": "演出",
       "district": "中正區",
@@ -385,7 +337,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-24",
+      "id": "culture-21",
       "title": "陳必先2026鋼琴獨奏會─紀念曹永坤先生逝世20周年",
       "category": "演出",
       "district": "中正區",
@@ -401,7 +353,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-25",
+      "id": "culture-22",
       "title": "國樂尋音－TCO市民國樂團音樂會",
       "category": "演出",
       "district": "中正區",
@@ -417,7 +369,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-26",
+      "id": "culture-23",
       "title": "青少好聲音Ⅺ－TCO青少年國樂團音樂會",
       "category": "演出",
       "district": "中正區",
@@ -433,7 +385,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-27",
+      "id": "culture-24",
       "title": "少年國樂魔法師XV — TCO少年國樂團音樂會",
       "category": "演出",
       "district": "中正區",
@@ -449,7 +401,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-28",
+      "id": "culture-25",
       "title": "法蘭西之聲",
       "category": "演出",
       "district": "中正區",
@@ -465,7 +417,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-29",
+      "id": "culture-26",
       "title": "WJSO新年音樂會",
       "category": "演出",
       "district": "中正區",
@@ -481,7 +433,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-30",
+      "id": "culture-27",
       "title": "《大河劇神曲再現》",
       "category": "演出",
       "district": "南港區",
@@ -497,55 +449,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-31",
-      "title": "狂美親子音樂劇場《聖誕危機》",
-      "category": "演出",
-      "district": "信義區",
-      "location": "臺北市政大樓親子劇場",
-      "address": "臺北市信義區市府路1號2樓",
-      "lat": 25.0375417,
-      "lng": 121.5644327,
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "description": "",
-      "fee": "付費",
-      "url": "",
-      "source": "culture.tw"
-    },
-    {
-      "id": "culture-32",
-      "title": "納莫拉澤2026鋼琴獨奏會",
-      "category": "演出",
-      "district": "中正區",
-      "location": "國家兩廳院演奏廳",
-      "address": "臺北市中正區中山南路21-1號",
-      "lat": 25.0367564,
-      "lng": 121.519047,
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "description": "",
-      "fee": "付費",
-      "url": "",
-      "source": "culture.tw"
-    },
-    {
-      "id": "culture-33",
-      "title": "絕美蕭邦 ～ 林瑋祺2026鋼琴獨奏會",
-      "category": "演出",
-      "district": "中正區",
-      "location": "國家兩廳院演奏廳",
-      "address": "臺北市中正區中山南路21-1號",
-      "lat": 25.0367564,
-      "lng": 121.519047,
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "description": "",
-      "fee": "付費",
-      "url": "",
-      "source": "culture.tw"
-    },
-    {
-      "id": "culture-34",
+      "id": "culture-28",
       "title": "臺灣國際吉他藝術節2026「世紀新星 II」",
       "category": "演出",
       "district": "中正區",
@@ -561,7 +465,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-35",
+      "id": "culture-29",
       "title": "《弦舞歐洲》富爾敦室內樂團 2026 臺灣巡迴音樂會",
       "category": "演出",
       "district": "中正區",
@@ -577,7 +481,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-36",
+      "id": "culture-30",
       "title": "日本早稻田爵士大樂團訪臺巡迴音樂會",
       "category": "演出",
       "district": "中正區",
@@ -593,39 +497,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-37",
-      "title": "2026  VoxUnity International Choral Festival 沃！國際合唱音樂節",
-      "category": "演出",
-      "district": "中正區",
-      "location": "新北市藝文中心演藝廳",
-      "address": "新北市板橋區莊敬路62號",
-      "lat": 25.0261237,
-      "lng": 121.4723509,
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "description": "",
-      "fee": "付費",
-      "url": "",
-      "source": "culture.tw"
-    },
-    {
-      "id": "culture-38",
-      "title": "《古典・當代・跨界》尤里·凱恩 與 新藝術管弦樂團",
-      "category": "演出",
-      "district": "信義區",
-      "location": "誠品表演廳",
-      "address": "臺北市信義區菸廠路88號B1",
-      "lat": 25.04475517961833,
-      "lng": 121.56143652677528,
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "description": "",
-      "fee": "付費",
-      "url": "",
-      "source": "culture.tw"
-    },
-    {
-      "id": "culture-39",
+      "id": "culture-31",
       "title": "璞玉含光系列－林秉寬鋼琴獨奏會",
       "category": "演出",
       "district": "中正區",
@@ -641,7 +513,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-40",
+      "id": "culture-32",
       "title": "《2026臺北爵士大樂隊聖誕音樂會》",
       "category": "演出",
       "district": "中正區",
@@ -657,7 +529,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-41",
+      "id": "culture-33",
       "title": "木樓合唱團《人聲旅歌：源自史詩、火焰與聲的歸宿》",
       "category": "演出",
       "district": "中正區",
@@ -673,7 +545,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-42",
+      "id": "culture-34",
       "title": "男高音 王 典 首演30週年音樂會",
       "category": "演出",
       "district": "中正區",
@@ -689,7 +561,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-43",
+      "id": "culture-35",
       "title": "狂美《璀璨經典百老匯》交響音樂會-2027震撼再現",
       "category": "演出",
       "district": "中正區",
@@ -705,7 +577,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-44",
+      "id": "culture-36",
       "title": "《浮光極舞》雅頌合奏團第47季定期音樂會",
       "category": "演出",
       "district": "中正區",
@@ -721,7 +593,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-45",
+      "id": "culture-37",
       "title": "《風笙 SS Project》薩克斯風Ｘ笙音樂會",
       "category": "演出",
       "district": "中正區",
@@ -737,7 +609,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-46",
+      "id": "culture-38",
       "title": "郭肜肜 個人揚琴音樂會",
       "category": "演出",
       "district": "中正區",
@@ -753,7 +625,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-47",
+      "id": "culture-39",
       "title": "金采合唱團「風聲水起」十一週年公益關懷音樂會",
       "category": "演出",
       "district": "南港區",
@@ -769,7 +641,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-48",
+      "id": "culture-40",
       "title": "⟪冷焰⟫ Marc Danel與李昀陽",
       "category": "演出",
       "district": "中正區",
@@ -785,7 +657,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-49",
+      "id": "culture-41",
       "title": "潘昱同鋼琴獨奏會",
       "category": "演出",
       "district": "中正區",
@@ -801,23 +673,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-50",
-      "title": "【ESO 大師精選】烈聲與低語－梵志登與ESO",
-      "category": "演出",
-      "district": "中正區",
-      "location": "國家音樂廳",
-      "address": "臺北市中正區中山南路21-1號，信義路側",
-      "lat": 25.0367564,
-      "lng": 121.519047,
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "description": "",
-      "fee": "付費",
-      "url": "",
-      "source": "culture.tw"
-    },
-    {
-      "id": "culture-51",
+      "id": "culture-42",
       "title": "2026大觀國際表演藝術節－國樂跨界劇場【馬嵬坡上】",
       "category": "演出",
       "district": "中正區",
@@ -833,23 +689,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-52",
-      "title": "2026大觀國際表演藝術節-【星耀斯拉夫】",
-      "category": "演出",
-      "district": "中正區",
-      "location": "臺藝表演廳",
-      "address": "新北市板橋區大觀路一段59號",
-      "lat": 25.00689,
-      "lng": 121.44829425338145,
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "description": "",
-      "fee": "付費",
-      "url": "",
-      "source": "culture.tw"
-    },
-    {
-      "id": "culture-53",
+      "id": "culture-43",
       "title": "NSO《愛與昇華》音樂會",
       "category": "演出",
       "district": "中正區",
@@ -865,7 +705,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-54",
+      "id": "culture-44",
       "title": "四十週年系列《呂紹嘉、葛里戈里恩與NSO》",
       "category": "演出",
       "district": "中正區",
@@ -881,7 +721,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-55",
+      "id": "culture-45",
       "title": "韓德爾神劇「彌賽亞」",
       "category": "演出",
       "district": "中正區",
@@ -897,7 +737,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-56",
+      "id": "culture-46",
       "title": "心樂合唱團2026年度音樂會—《蛻變》",
       "category": "演出",
       "district": "中正區",
@@ -913,7 +753,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-57",
+      "id": "culture-47",
       "title": "《迴響​》陳品樺薩克斯風獨奏會",
       "category": "演出",
       "district": "中正區",
@@ -929,7 +769,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-58",
+      "id": "culture-48",
       "title": "向貝多芬致敬｜吉爾特伯格 × TSO I",
       "category": "演出",
       "district": "中正區",
@@ -945,7 +785,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-59",
+      "id": "culture-49",
       "title": "向貝多芬致敬｜吉爾特伯格 × TSO II",
       "category": "演出",
       "district": "中正區",
@@ -961,7 +801,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-60",
+      "id": "culture-50",
       "title": "【爵士禾聲08】再見・再遇見｜黃彥斌《緣》專輯巡迴",
       "category": "演出",
       "district": "中山區",
@@ -977,7 +817,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-61",
+      "id": "culture-51",
       "title": "藝聲家《千秋管弦之夜》2027夢想啟航",
       "category": "演出",
       "district": "中正區",
@@ -993,7 +833,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-62",
+      "id": "culture-52",
       "title": "孫小媚大提琴獨奏會《羅斯托波維奇委託創作大提琴作品》",
       "category": "演出",
       "district": "中正區",
@@ -1009,7 +849,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-63",
+      "id": "culture-53",
       "title": "《蘇珊娜》── 弗洛依德歌劇中的孤獨、偏見與憐憫",
       "category": "演出",
       "district": "中正區",
@@ -1025,7 +865,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-64",
+      "id": "culture-54",
       "title": "《致斯拉瓦》詹書婷2026大提琴獨奏會",
       "category": "演出",
       "district": "中正區",
@@ -1041,7 +881,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-65",
+      "id": "culture-55",
       "title": "光與影之間：台灣與荷蘭的聲音對話",
       "category": "演出",
       "district": "中正區",
@@ -1057,7 +897,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-66",
+      "id": "culture-56",
       "title": "《低語》蕭立群上低音薩克斯風獨奏會",
       "category": "演出",
       "district": "中正區",
@@ -1073,7 +913,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-67",
+      "id": "culture-57",
       "title": "夜之靜域 何婉甄鋼琴獨奏會~~你不在的地方，才有幸福",
       "category": "演出",
       "district": "中正區",
@@ -1089,7 +929,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-68",
+      "id": "culture-58",
       "title": "劉頡熙 麥安琪鋼琴演奏會",
       "category": "演出",
       "district": "中正區",
@@ -1105,7 +945,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-69",
+      "id": "culture-59",
       "title": "劉宜學鋼琴獨奏會",
       "category": "演出",
       "district": "中正區",
@@ -1121,7 +961,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-70",
+      "id": "culture-60",
       "title": "¡Danzando! 『現在，跳舞中！』",
       "category": "演出",
       "district": "中正區",
@@ -1137,7 +977,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-71",
+      "id": "culture-61",
       "title": "光之境-吳思潔、林灝維&台北愛樂",
       "category": "演出",
       "district": "中正區",
@@ -1153,7 +993,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-72",
+      "id": "culture-62",
       "title": "「琴牽法藍西-歲末的雙琴對話」",
       "category": "演出",
       "district": "南港區",
@@ -1169,7 +1009,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-73",
+      "id": "culture-63",
       "title": "熱情之鍵-浪漫之弦 陳介涵與臺大校友交響樂團",
       "category": "演出",
       "district": "中正區",
@@ -1185,7 +1025,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-74",
+      "id": "culture-64",
       "title": "何婕榕小提琴獨奏會Sincere",
       "category": "演出",
       "district": "中正區",
@@ -1201,7 +1041,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-75",
+      "id": "culture-65",
       "title": "貝多芬九宮格－蓋伊 x 貝多芬鋼琴奏鳴曲全集",
       "category": "演出",
       "district": "中正區",
@@ -1217,7 +1057,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-76",
+      "id": "culture-66",
       "title": "《天織星光2》和諧之聲歌手新年音樂會",
       "category": "演出",
       "district": "中正區",
@@ -1233,7 +1073,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-77",
+      "id": "culture-67",
       "title": "柏林愛樂中提琴首席梅第揚　全本巴赫無伴奏大提琴組曲",
       "category": "演出",
       "district": "中正區",
@@ -1249,7 +1089,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-78",
+      "id": "culture-68",
       "title": "瓦洛金2027鋼琴獨奏會",
       "category": "演出",
       "district": "中正區",
@@ -1265,7 +1105,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-79",
+      "id": "culture-69",
       "title": "路易沙達2027鋼琴獨奏會",
       "category": "演出",
       "district": "中正區",
@@ -1281,7 +1121,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-80",
+      "id": "culture-70",
       "title": "巴佛傑2027鋼琴獨奏會",
       "category": "演出",
       "district": "中正區",
@@ -1297,7 +1137,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-81",
+      "id": "culture-71",
       "title": "馬丁．賈西亞．賈西亞2027鋼琴獨奏會",
       "category": "演出",
       "district": "中正區",
@@ -1313,7 +1153,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-82",
+      "id": "culture-72",
       "title": "布蘭德爾與我－周善祥2027鋼琴獨奏會",
       "category": "演出",
       "district": "中正區",
@@ -1329,7 +1169,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-83",
+      "id": "culture-73",
       "title": "愛與命定的形塑-古諾《羅密歐與茱麗葉》歌劇選粹",
       "category": "演出",
       "district": "南港區",
@@ -1345,7 +1185,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-84",
+      "id": "culture-74",
       "title": "作品編號五十九－丹奈爾四重奏",
       "category": "演出",
       "district": "中正區",
@@ -1361,7 +1201,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-85",
+      "id": "culture-75",
       "title": "《四季》2026台北青管系列音樂會",
       "category": "演出",
       "district": "中正區",
@@ -1377,7 +1217,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-86",
+      "id": "culture-76",
       "title": "欣響室內管樂團『聖誕音樂嘉年華II』",
       "category": "演出",
       "district": "中正區",
@@ -1393,7 +1233,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-87",
+      "id": "culture-77",
       "title": "【骰子】劉泑汝揚琴獨奏會",
       "category": "演出",
       "district": "中正區",
@@ -1409,7 +1249,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-88",
+      "id": "culture-78",
       "title": "福爾摩沙合唱團2026系列音樂會之四《聖誕音樂會》",
       "category": "演出",
       "district": "中正區",
@@ -1425,23 +1265,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-89",
-      "title": "十年之約・感恩的樂音",
-      "category": "演出",
-      "district": "中正區",
-      "location": "臺北市中山堂光復廳",
-      "address": "臺北市中正區延平南路98號-秀山門入場",
-      "lat": 25.043132854974356,
-      "lng": 121.51010459577952,
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "description": "",
-      "fee": "付費",
-      "url": "",
-      "source": "culture.tw"
-    },
-    {
-      "id": "culture-90",
+      "id": "culture-79",
       "title": "廖培鈞2026鋼琴獨奏會—巴黎的夜宴",
       "category": "演出",
       "district": "中正區",
@@ -1457,7 +1281,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-91",
+      "id": "culture-80",
       "title": "【ESO大師精選】命運迴旋——梵志登與ESO",
       "category": "演出",
       "district": "中正區",
@@ -1473,7 +1297,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-92",
+      "id": "culture-81",
       "title": "女高音蔡澐宣獨唱會",
       "category": "演出",
       "district": "中正區",
@@ -1489,7 +1313,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-93",
+      "id": "culture-82",
       "title": "2027路耀祖小提琴獨奏會",
       "category": "演出",
       "district": "中正區",
@@ -1505,7 +1329,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-94",
+      "id": "culture-83",
       "title": "義聲璀璨II - 女高音羅心汝及男中音李仁傑歌劇選粹音樂會",
       "category": "演出",
       "district": "中正區",
@@ -1521,7 +1345,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-95",
+      "id": "culture-84",
       "title": "國北教大131週年校慶音樂會",
       "category": "演出",
       "district": "中正區",
@@ -1537,7 +1361,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-96",
+      "id": "culture-85",
       "title": "《燈塔》",
       "category": "演出",
       "district": "南港區",
@@ -1553,7 +1377,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-97",
+      "id": "culture-86",
       "title": "暗影・光影",
       "category": "演出",
       "district": "中正區",
@@ -1569,7 +1393,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-98",
+      "id": "culture-87",
       "title": "憶起巴洛克V：笛聲悠悠的浪漫",
       "category": "演出",
       "district": "中正區",
@@ -1585,7 +1409,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-99",
+      "id": "culture-88",
       "title": "合唱．音樂劇—金牌指揮徐惠君與台北愛樂少年及兒童合唱團音樂會",
       "category": "演出",
       "district": "中正區",
@@ -1601,7 +1425,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-100",
+      "id": "culture-89",
       "title": "《人聲壯遊VII琥珀个歌》台北愛樂青年合唱團",
       "category": "演出",
       "district": "中正區",
@@ -1617,7 +1441,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-101",
+      "id": "culture-90",
       "title": "傳愛在康橋 2027林口康橋管弦樂團年度公益音樂會",
       "category": "演出",
       "district": "中正區",
@@ -1633,7 +1457,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-102",
+      "id": "culture-91",
       "title": "《探戈的六種凝望》｜ 四重奏之夜",
       "category": "演出",
       "district": "中山區",
@@ -1649,7 +1473,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-103",
+      "id": "culture-92",
       "title": "《探戈的午後述說》｜ 人聲與班多鈕",
       "category": "演出",
       "district": "中山區",
@@ -1665,7 +1489,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-104",
+      "id": "culture-93",
       "title": "PiaCon: TwoFold — SLSMusic × BoyViolin Duo Recital",
       "category": "演出",
       "district": "中正區",
@@ -1681,7 +1505,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-105",
+      "id": "culture-94",
       "title": "「創樂者」點亮百老匯  創樂者藝術～下午茶音樂篇",
       "category": "演出",
       "district": "中正區",
@@ -1697,7 +1521,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-106",
+      "id": "culture-95",
       "title": "迴響千年：從素歌到靈歌的生命足跡",
       "category": "演出",
       "district": "南港區",
@@ -1713,7 +1537,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-107",
+      "id": "culture-96",
       "title": "陽光20–200貝多芬 總監嚴選‧琴聲‧情深",
       "category": "演出",
       "district": "中正區",
@@ -1729,7 +1553,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-108",
+      "id": "culture-97",
       "title": "金車2027獨奏之夜 — 陸逸軒鋼琴獨奏會",
       "category": "演出",
       "district": "中正區",
@@ -1745,7 +1569,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-109",
+      "id": "culture-98",
       "title": "溫金龍二胡樂團2027年度巡演   琴深往事浮生夢",
       "category": "演出",
       "district": "中正區",
@@ -1761,7 +1585,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-110",
+      "id": "culture-99",
       "title": "《半夜場｜跨線 禾禾×半線2027跨年音樂會》",
       "category": "演出",
       "district": "中山區",
@@ -1777,7 +1601,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-111",
+      "id": "culture-100",
       "title": "達康.come演唱會《馬鹿と野郎》",
       "category": "演出",
       "district": "中正區",
@@ -1793,7 +1617,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-112",
+      "id": "culture-101",
       "title": "絢麗系列 — 馬洛費耶夫鋼琴獨奏會",
       "category": "演出",
       "district": "中正區",
@@ -1809,23 +1633,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-113",
-      "title": "林佳鋐2026鋼琴獨奏會",
-      "category": "演出",
-      "district": "中正區",
-      "location": "國家音樂廳",
-      "address": "臺北市中正區中山南路21-1號，信義路側",
-      "lat": 25.0367564,
-      "lng": 121.519047,
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "description": "",
-      "fee": "付費",
-      "url": "",
-      "source": "culture.tw"
-    },
-    {
-      "id": "culture-114",
+      "id": "culture-102",
       "title": "CUBE BAND 2027當代作曲家專場《Coalesce》",
       "category": "演出",
       "district": "中正區",
@@ -1841,7 +1649,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-115",
+      "id": "culture-103",
       "title": "Flutopia 長笛六重奏音樂會",
       "category": "演出",
       "district": "中正區",
@@ -1857,7 +1665,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-116",
+      "id": "culture-104",
       "title": "政大管樂團115學年上學期期末公演《未竟之光》",
       "category": "演出",
       "district": "中正區",
@@ -1873,7 +1681,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-117",
+      "id": "culture-105",
       "title": "耶誕的火花",
       "category": "演出",
       "district": "中正區",
@@ -1889,7 +1697,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-118",
+      "id": "culture-106",
       "title": "當貝森朵夫遇見胡琴－維也納鋼琴、大提琴與二胡三重奏",
       "category": "演出",
       "district": "中正區",
@@ -1905,7 +1713,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-119",
+      "id": "culture-107",
       "title": "德奧靈魂與斯拉夫之春－帕維爾．卡奇諾夫鋼琴獨奏會",
       "category": "演出",
       "district": "中正區",
@@ -1921,7 +1729,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-120",
+      "id": "culture-108",
       "title": "《新境》Dr. Blue 口琴音樂會",
       "category": "演出",
       "district": "中正區",
@@ -1937,7 +1745,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-121",
+      "id": "culture-109",
       "title": "2027 安寧鋼琴獨奏會",
       "category": "演出",
       "district": "中正區",
@@ -1953,7 +1761,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-122",
+      "id": "culture-110",
       "title": "大師系列 — 席夫：未竟之路 — 賦格的藝術",
       "category": "演出",
       "district": "中正區",
@@ -1969,7 +1777,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-123",
+      "id": "culture-111",
       "title": "力晶2027藝文饗宴–率性與神祕：席夫爵士鋼琴獨奏會",
       "category": "演出",
       "district": "中正區",
@@ -1985,7 +1793,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-124",
+      "id": "culture-112",
       "title": "響韵共鳴——鈴木英史、西韵與幻響交響管樂團",
       "category": "演出",
       "district": "士林區",
@@ -2001,7 +1809,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-125",
+      "id": "culture-113",
       "title": "史詩與交響—TCO學院國樂團音樂會",
       "category": "演出",
       "district": "中正區",
@@ -2017,7 +1825,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-126",
+      "id": "culture-114",
       "title": "絲路梵歌—TCO青年國樂團音樂會",
       "category": "演出",
       "district": "中正區",
@@ -2033,7 +1841,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-127",
+      "id": "culture-115",
       "title": "巴黎之吻 2027雅卓藝術長笛團音樂會",
       "category": "演出",
       "district": "中正區",
@@ -2049,7 +1857,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-128",
+      "id": "culture-116",
       "title": "《六迴・間奏 The 6th Intermezzi》",
       "category": "演出",
       "district": "信義區",
@@ -2065,7 +1873,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-129",
+      "id": "culture-117",
       "title": "喣春聞笛—楊智越長笛演奏會",
       "category": "演出",
       "district": "中正區",
@@ -2081,7 +1889,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-130",
+      "id": "culture-118",
       "title": "【TSO推廣系列】聖誕音樂會",
       "category": "演出",
       "district": "中正區",
@@ -2097,7 +1905,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-131",
+      "id": "culture-119",
       "title": "【TCO】墨染絲弦—2027臺北市傳統藝術季開幕音樂會",
       "category": "演出",
       "district": "中正區",
@@ -2113,7 +1921,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-132",
+      "id": "culture-120",
       "title": "島嶼迴響—李英 & TCO",
       "category": "演出",
       "district": "中正區",
@@ -2129,7 +1937,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-133",
+      "id": "culture-121",
       "title": "【TCO】弦上風采—二胡名家之夜",
       "category": "演出",
       "district": "中正區",
@@ -2145,7 +1953,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-134",
+      "id": "culture-122",
       "title": "人生七章—張宇安 & TCO",
       "category": "演出",
       "district": "中正區",
@@ -2161,7 +1969,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-135",
+      "id": "culture-123",
       "title": "【TCO】今古琴心—2027臺北市傳統藝術季閉幕音樂會Ⅰ",
       "category": "演出",
       "district": "中正區",
@@ -2177,7 +1985,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-136",
+      "id": "culture-124",
       "title": "【TCO】風華初綻—2027臺北市傳統藝術季閉幕音樂會Ⅱ",
       "category": "演出",
       "district": "中正區",
@@ -2193,7 +2001,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-137",
+      "id": "culture-125",
       "title": "【歌行】以樂相知，以歌同行",
       "category": "演出",
       "district": "中正區",
@@ -2209,7 +2017,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-138",
+      "id": "culture-126",
       "title": "【2027新藝術樂季 I】 『雋永・生命之歌』理查・史特勞斯與當代之聲",
       "category": "演出",
       "district": "中正區",
@@ -2225,7 +2033,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-139",
+      "id": "culture-127",
       "title": "【TCO】品・小品—蕭奕飛2027二胡獨奏會",
       "category": "演出",
       "district": "中正區",
@@ -2241,7 +2049,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-140",
+      "id": "culture-128",
       "title": "【TCO】聲之形色—林姸彣東方管樂專場音樂會",
       "category": "演出",
       "district": "中正區",
@@ -2257,7 +2065,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-141",
+      "id": "culture-129",
       "title": "【TCO】臺灣胡琴四重奏",
       "category": "演出",
       "district": "中正區",
@@ -2273,7 +2081,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-142",
+      "id": "culture-130",
       "title": "【TCO】崑壇清音—崑曲小生名曲清唱會",
       "category": "演出",
       "district": "中正區",
@@ -2289,7 +2097,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-143",
+      "id": "culture-131",
       "title": "【TCO】決定之後？傳統器樂與 DJ 的創作衝撞Ⅱ",
       "category": "演出",
       "district": "中正區",
@@ -2305,7 +2113,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-144",
+      "id": "culture-132",
       "title": "【TCO】樂旅人生—緣—陳婷怡2027胡琴獨奏會",
       "category": "演出",
       "district": "中正區",
@@ -2321,7 +2129,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-145",
+      "id": "culture-133",
       "title": "【TCO】笙態樂園II—朱樂寧2027笙獨奏會",
       "category": "演出",
       "district": "中正區",
@@ -2337,7 +2145,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-146",
+      "id": "culture-134",
       "title": "【TCO】融—科技揚琴與602揚琴實驗音樂會",
       "category": "演出",
       "district": "中正區",
@@ -2353,7 +2161,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-147",
+      "id": "culture-135",
       "title": "【TCO】Drumily Hotel 擊樂劇場",
       "category": "演出",
       "district": "中正區",
@@ -2369,7 +2177,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-148",
+      "id": "culture-136",
       "title": "【TCO】跨域新聲—加拿大龍吟滄海樂團臺灣首演",
       "category": "演出",
       "district": "中正區",
@@ -2385,7 +2193,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-149",
+      "id": "culture-137",
       "title": "廖昶智2027短笛獨奏會《Piccolo Connections》",
       "category": "演出",
       "district": "士林區",
@@ -2401,7 +2209,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-150",
+      "id": "culture-138",
       "title": "四季風華─國立臺灣師範大學校友國樂團年度音樂會",
       "category": "演出",
       "district": "中正區",
@@ -2417,7 +2225,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-151",
+      "id": "culture-139",
       "title": "2027亞洲國際文化藝術音樂盛典",
       "category": "演出",
       "district": "中山區",
@@ -2433,7 +2241,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-152",
+      "id": "culture-140",
       "title": "紀頌恩木琴獨奏會《遇見荷蘭》",
       "category": "演出",
       "district": "中正區",
@@ -2449,7 +2257,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-153",
+      "id": "culture-141",
       "title": "狂美十週年系列音樂會《展覽會之畫》",
       "category": "演出",
       "district": "中正區",
@@ -2465,7 +2273,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-154",
+      "id": "culture-142",
       "title": "狂美十週年系列音樂會IV《風起桃源》",
       "category": "演出",
       "district": "中正區",
@@ -2481,7 +2289,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-155",
+      "id": "culture-143",
       "title": "《璀璨星聲》2026聖誕流行演唱音樂會",
       "category": "演出",
       "district": "中正區",
@@ -2497,7 +2305,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-156",
+      "id": "culture-144",
       "title": "跨樂鋼琴三重奏 跨樂知音II",
       "category": "演出",
       "district": "中正區",
@@ -2513,7 +2321,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-157",
+      "id": "culture-145",
       "title": "日月光藝文饗宴 史蒂芬．伊瑟利斯 ╳ 臺灣名家室內樂",
       "category": "演出",
       "district": "中正區",
@@ -2529,7 +2337,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-158",
+      "id": "culture-146",
       "title": "2027TIFA 史蒂芬．伊瑟利斯 大提琴獨奏會",
       "category": "演出",
       "district": "中正區",
@@ -2545,7 +2353,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-159",
+      "id": "culture-147",
       "title": "2027TIFA 三個人《臨界之身》",
       "category": "演出",
       "district": "中正區",
@@ -2561,7 +2369,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-160",
+      "id": "culture-148",
       "title": "力晶2027藝文饗宴 齊瑪曼鋼琴獨奏會",
       "category": "演出",
       "district": "中正區",
@@ -2577,7 +2385,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-161",
+      "id": "culture-149",
       "title": "2027TIFA 科拉琴大師索娜．喬巴特音樂會",
       "category": "演出",
       "district": "中正區",
@@ -2593,7 +2401,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-162",
+      "id": "culture-150",
       "title": "2027TIFA 聲影如詩－侯孝賢的音樂紀行",
       "category": "演出",
       "district": "中正區",
@@ -2609,7 +2417,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-163",
+      "id": "culture-151",
       "title": "2027TIFA 假聲男高音雅各．奧林斯基《#LetsBaRock》",
       "category": "演出",
       "district": "中正區",
@@ -2625,7 +2433,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-164",
+      "id": "culture-152",
       "title": "2027TIFA《北境琴語》道斯加德、范特捷與NSO",
       "category": "演出",
       "district": "中正區",
@@ -2641,7 +2449,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-165",
+      "id": "culture-153",
       "title": "樂聲東方-吟遊詩人",
       "category": "演出",
       "district": "中正區",
@@ -2657,7 +2465,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-166",
+      "id": "culture-154",
       "title": "《銀色天鵝》桃園室內合唱團2027冬季音樂會",
       "category": "演出",
       "district": "中正區",
@@ -2673,7 +2481,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-167",
+      "id": "culture-155",
       "title": "臺灣國樂團《聲動．無界》",
       "category": "演出",
       "district": "士林區",
@@ -2689,7 +2497,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-168",
+      "id": "culture-156",
       "title": "臺灣國樂團《雙管齊鳴》",
       "category": "演出",
       "district": "中正區",
@@ -2705,7 +2513,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-169",
+      "id": "culture-157",
       "title": "安德魯．李頓與NSO《火鳥》",
       "category": "演出",
       "district": "中正區",
@@ -2721,7 +2529,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-170",
+      "id": "culture-158",
       "title": "四十週年系列《林望傑、希斯金與NSO》",
       "category": "演出",
       "district": "中正區",
@@ -2737,7 +2545,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-171",
+      "id": "culture-159",
       "title": "《金色迴響》準．馬寇爾、史蒂芬．多爾與NSO",
       "category": "演出",
       "district": "中正區",
@@ -2753,7 +2561,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-172",
+      "id": "culture-160",
       "title": "NSO室內樂《舞花八門》",
       "category": "演出",
       "district": "中正區",
@@ -2769,7 +2577,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-173",
+      "id": "culture-161",
       "title": "NSO室內樂《舒伯特：永恆的迴響》",
       "category": "演出",
       "district": "中正區",
@@ -2785,7 +2593,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-174",
+      "id": "culture-162",
       "title": "NSO ✕ 麗寶彩雲室內樂系列 III《號角光影：音聲的舞動》",
       "category": "演出",
       "district": "中正區",
@@ -2801,7 +2609,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-175",
+      "id": "culture-163",
       "title": "NSO室內樂《落日餘暉的浪漫》",
       "category": "演出",
       "district": "中正區",
@@ -2817,7 +2625,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-176",
+      "id": "culture-164",
       "title": "NSO ✕ 麗寶彩雲室內樂系列 IV《魔法號角》",
       "category": "演出",
       "district": "中正區",
@@ -2833,7 +2641,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-177",
+      "id": "culture-165",
       "title": "NSO室內樂《邀你共舞》",
       "category": "演出",
       "district": "中正區",
@@ -2849,7 +2657,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-178",
+      "id": "culture-166",
       "title": "新北市交響樂團《金色樂章：維也納之夜》",
       "category": "演出",
       "district": "中正區",
@@ -2865,7 +2673,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-179",
+      "id": "culture-167",
       "title": "胡志瑋與蘇孟風 長笛與吉他室內樂音樂會",
       "category": "演出",
       "district": "中正區",
@@ -2881,7 +2689,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-180",
+      "id": "culture-168",
       "title": "力晶2027藝文饗宴：馬太受難曲三百年—萊比錫布商大廈管絃樂團與聖多馬少年合唱團",
       "category": "演出",
       "district": "中正區",
@@ -2897,7 +2705,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-181",
+      "id": "culture-169",
       "title": "《頂尖對決X》陳冠宇＆陳文婉 2027四手聯彈音樂會",
       "category": "演出",
       "district": "中正區",
@@ -2913,7 +2721,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-182",
+      "id": "culture-170",
       "title": "2027中華國樂團新年音樂會",
       "category": "演出",
       "district": "中正區",
@@ -2929,7 +2737,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-183",
+      "id": "culture-171",
       "title": "梅尼可夫2027鋼琴獨奏會",
       "category": "演出",
       "district": "中正區",
@@ -2945,7 +2753,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-184",
+      "id": "culture-172",
       "title": "《旋舞之詩》  安聲交響樂團",
       "category": "演出",
       "district": "士林區",
@@ -2961,7 +2769,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-185",
+      "id": "culture-173",
       "title": "《光的樣貌》2027王冠傑單簧管獨奏會",
       "category": "演出",
       "district": "中正區",
@@ -2977,7 +2785,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-186",
+      "id": "culture-174",
       "title": "在光中前行 花蓮黎明50週年感恩音樂會",
       "category": "演出",
       "district": "大安區",
@@ -2993,7 +2801,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-187",
+      "id": "culture-175",
       "title": "薩氏夫妻 —【光境・四季】 陳力鋒、黃珮涵的聲影詩篇",
       "category": "演出",
       "district": "中正區",
@@ -3009,7 +2817,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-188",
+      "id": "culture-176",
       "title": "木石共鳴 演奏會",
       "category": "演出",
       "district": "中山區",
@@ -3025,7 +2833,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-189",
+      "id": "culture-177",
       "title": "2027臺灣貝斯音樂節｜臺荷共製｜享象╳忠泰樂生活",
       "category": "演出",
       "district": "中山區",
@@ -3041,7 +2849,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-190",
+      "id": "culture-178",
       "title": "世紀新聲I",
       "category": "演出",
       "district": "信義區",
@@ -3057,7 +2865,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-191",
+      "id": "culture-179",
       "title": "Wow! SING! 2026 華新聖誕音樂會",
       "category": "演出",
       "district": "中正區",
@@ -3073,7 +2881,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-192",
+      "id": "culture-180",
       "title": "【2027 TSO 首席指揮】里柏瑞契、阿布杜萊默夫與TSO",
       "category": "演出",
       "district": "中正區",
@@ -3089,7 +2897,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-193",
+      "id": "culture-181",
       "title": "【2027 TSO 名家系列】艾爾茲、莫瑟與TSO",
       "category": "演出",
       "district": "中正區",
@@ -3105,7 +2913,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-194",
+      "id": "culture-182",
       "title": "【2027 TSO 名家系列】金善昱與TSO",
       "category": "演出",
       "district": "中正區",
@@ -3121,7 +2929,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-195",
+      "id": "culture-183",
       "title": "【2027 TSO 首席指揮】里柏瑞契、佛絲特與TSO",
       "category": "演出",
       "district": "中正區",
@@ -3137,7 +2945,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-196",
+      "id": "culture-184",
       "title": "【2027 TSO 大師系列】殷巴爾、比爾曼與TSO",
       "category": "演出",
       "district": "中正區",
@@ -3153,7 +2961,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-197",
+      "id": "culture-185",
       "title": "【2027 TSO 大師系列】殷巴爾與TSO之馬勒第四號",
       "category": "演出",
       "district": "中正區",
@@ -3169,7 +2977,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-198",
+      "id": "culture-186",
       "title": "【2027 TSO 大師系列】殷巴爾與TSO之馬勒第三號",
       "category": "演出",
       "district": "中正區",
@@ -3185,7 +2993,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-199",
+      "id": "culture-187",
       "title": "【2027 TSO 首席指揮】里柏瑞契與TSO之曼修靈安魂曲臺灣首演",
       "category": "演出",
       "district": "中正區",
@@ -3201,7 +3009,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-200",
+      "id": "culture-188",
       "title": "【2027 TSO 首席指揮】里柏瑞契、魯伊斯與TSO",
       "category": "演出",
       "district": "中正區",
@@ -3217,7 +3025,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-201",
+      "id": "culture-189",
       "title": "【2027 TSO 室內沙龍】比爾曼、簡佩盈與TSO獨奏家",
       "category": "演出",
       "district": "南港區",
@@ -3233,7 +3041,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-202",
+      "id": "culture-190",
       "title": "【2027 TSO 夏日音樂漫步】梁喬信、張凱閔與TSO獨奏家",
       "category": "演出",
       "district": "南港區",
@@ -3249,7 +3057,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-203",
+      "id": "culture-191",
       "title": "【2027 TSO 夏日音樂漫步】梁喬信與TSO音樂家",
       "category": "演出",
       "district": "南港區",
@@ -3265,7 +3073,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-204",
+      "id": "culture-192",
       "title": "【2027 TSO 夏日音樂漫步】莊東杰、艾維塔與TSO",
       "category": "演出",
       "district": "中正區",
@@ -3281,7 +3089,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-205",
+      "id": "culture-193",
       "title": "【2027 TSO大師系列】殷巴爾、曾宇謙與TSO",
       "category": "演出",
       "district": "中正區",
@@ -3297,7 +3105,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-206",
+      "id": "culture-194",
       "title": "【2027 TSO大師系列】殷巴爾與TSO─藍鬍子公爵的城堡",
       "category": "演出",
       "district": "中正區",
@@ -3313,7 +3121,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-207",
+      "id": "culture-195",
       "title": "【2027 TSO 夏日音樂漫步】艾維塔與TSO音樂家",
       "category": "演出",
       "district": "中正區",
@@ -3329,7 +3137,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-208",
+      "id": "culture-196",
       "title": "【2027 TSO 大師系列】殷巴爾與TSO之馬勒第二號",
       "category": "演出",
       "district": "中正區",
@@ -3345,7 +3153,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-209",
+      "id": "culture-197",
       "title": "【2027 TSO 特別企劃】向貝多芬致敬─維特哈絲與TSO獨奏家 I",
       "category": "演出",
       "district": "中正區",
@@ -3361,7 +3169,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-210",
+      "id": "culture-198",
       "title": "【2027 TSO 特別企劃】向貝多芬致敬─維特哈絲與TSO獨奏家II",
       "category": "演出",
       "district": "中正區",
@@ -3377,7 +3185,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-211",
+      "id": "culture-199",
       "title": "【2027 TSO 特別企劃】向貝多芬致敬─維特哈絲貝多芬小提琴奏鳴曲全本獨奏會 I",
       "category": "演出",
       "district": "中正區",
@@ -3393,7 +3201,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-212",
+      "id": "culture-200",
       "title": "【2027 TSO 特別企劃】向貝多芬致敬─維特哈絲貝多芬小提琴奏鳴曲全本獨奏會 II",
       "category": "演出",
       "district": "中正區",
@@ -3409,7 +3217,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-213",
+      "id": "culture-201",
       "title": "【2027 TSO 特別企劃】向貝多芬致敬─維特哈絲貝多芬小提琴奏鳴曲全本獨奏會 III",
       "category": "演出",
       "district": "中正區",
@@ -3425,7 +3233,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-214",
+      "id": "culture-202",
       "title": "【2027 TSO 特別企劃】維特哈絲與TSO",
       "category": "演出",
       "district": "中正區",
@@ -3441,7 +3249,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-215",
+      "id": "culture-203",
       "title": "百年回聲 —向史蒂芬·福斯特致敬—",
       "category": "演出",
       "district": "南港區",
@@ -3457,7 +3265,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-216",
+      "id": "culture-204",
       "title": "愛在脊時2026慈善音樂會",
       "category": "演出",
       "district": "北投區",
@@ -3473,7 +3281,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-217",
+      "id": "culture-205",
       "title": "巴迪好拾光—巴迪2027年度公演I",
       "category": "演出",
       "district": "南港區",
@@ -3489,7 +3297,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-218",
+      "id": "culture-206",
       "title": "楓聆女聲2027年度音樂會《楓告訴我》",
       "category": "演出",
       "district": "南港區",
@@ -3505,7 +3313,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-219",
+      "id": "culture-207",
       "title": "《呂泉生～榮星一脈・薪火相續》",
       "category": "演出",
       "district": "中正區",
@@ -3521,7 +3329,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-220",
+      "id": "culture-208",
       "title": "2027女高音王秋雯獨唱會 | 世紀末的餘韻 –跨世紀的義式詠嘆",
       "category": "演出",
       "district": "中正區",
@@ -3537,7 +3345,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-221",
+      "id": "culture-209",
       "title": "力晶2027藝文饗宴 — 北德廣播易北愛樂樂團",
       "category": "演出",
       "district": "中正區",
@@ -3553,7 +3361,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-222",
+      "id": "culture-210",
       "title": "台新銀行經典饗宴 — 北德廣播易北愛樂樂團",
       "category": "演出",
       "district": "中正區",
@@ -3569,7 +3377,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-223",
+      "id": "culture-211",
       "title": "李承育薩克斯風 獨奏會 ｜爵士鬧元宵",
       "category": "演出",
       "district": "中正區",
@@ -3585,7 +3393,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-224",
+      "id": "culture-212",
       "title": "《尋》台北愛樂市民女聲合唱團歲末音樂會",
       "category": "演出",
       "district": "南港區",
@@ -3601,7 +3409,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-225",
+      "id": "culture-213",
       "title": "李承育薩克斯風 獨奏會 ｜古典的搖擺篇章",
       "category": "演出",
       "district": "中正區",
@@ -3617,7 +3425,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-226",
+      "id": "culture-214",
       "title": "謝列波夫鋼琴獨奏會─葛令卡如是說",
       "category": "演出",
       "district": "中正區",
@@ -3633,7 +3441,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-227",
+      "id": "culture-215",
       "title": "2027吳奇叡首場創作音樂會",
       "category": "演出",
       "district": "信義區",
@@ -3649,7 +3457,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-228",
+      "id": "culture-216",
       "title": "台大交響樂團2027冬季公演《暗夜晨光》",
       "category": "演出",
       "district": "中正區",
@@ -3665,7 +3473,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-229",
+      "id": "culture-217",
       "title": "時之迴響-弦樂室內樂音樂會",
       "category": "演出",
       "district": "信義區",
@@ -3681,7 +3489,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-230",
+      "id": "culture-218",
       "title": "2027富瑜室內樂集《繁花三稜鏡》",
       "category": "演出",
       "district": "中正區",
@@ -3697,7 +3505,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-231",
+      "id": "culture-219",
       "title": "《巾幗樂章》—2027台北愛樂少年管樂團定期音樂會",
       "category": "演出",
       "district": "中正區",
@@ -3713,7 +3521,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-232",
+      "id": "culture-220",
       "title": "《走進配樂森林》夢幻交響音樂會",
       "category": "演出",
       "district": "中正區",
@@ -3729,7 +3537,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-233",
+      "id": "culture-221",
       "title": "文化觀光傳統表演藝術劇場-臺北戲棚",
       "category": "演出",
       "district": "中山區",
@@ -3745,7 +3553,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-234",
+      "id": "culture-222",
       "title": "2026國光劇團「微劇場」",
       "category": "演出",
       "district": "士林區",
@@ -3761,7 +3569,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-235",
+      "id": "culture-223",
       "title": "過渡空間2026年首部劇場作品《過渡》",
       "category": "演出",
       "district": "松山區",
@@ -3777,7 +3585,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-236",
+      "id": "culture-224",
       "title": "娛人時代《班會別鬧！》",
       "category": "演出",
       "district": "中山區",
@@ -3793,7 +3601,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-237",
+      "id": "culture-225",
       "title": "音樂劇《三個不結婚的女人》",
       "category": "演出",
       "district": "松山區",
@@ -3809,7 +3617,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-238",
+      "id": "culture-226",
       "title": "《神隱少女》舞台劇",
       "category": "演出",
       "district": "中正區",
@@ -3825,7 +3633,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-239",
+      "id": "culture-227",
       "title": "吳念真國民戲劇《人間條件三》台北上午零時",
       "category": "演出",
       "district": "松山區",
@@ -3841,39 +3649,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-240",
-      "title": "國立臺灣戲曲學院復興京劇團 《封神風雲》神榜降臨 ‧ 封神再起",
-      "category": "演出",
-      "district": "松山區",
-      "location": "臺北市藝文推廣處城市舞台",
-      "address": "臺北市松山區八德路三段25號",
-      "lat": 25.04861453425399,
-      "lng": 121.55146145758658,
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "description": "",
-      "fee": "付費",
-      "url": "",
-      "source": "culture.tw"
-    },
-    {
-      "id": "culture-241",
-      "title": "音樂劇《跑跑殭丙仁》",
-      "category": "演出",
-      "district": "士林區",
-      "location": "臺北表演藝術中心 球劇場",
-      "address": "臺北市士林區劍潭路1號",
-      "lat": 25.0847069488325,
-      "lng": 121.524399267913,
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "description": "",
-      "fee": "付費",
-      "url": "",
-      "source": "culture.tw"
-    },
-    {
-      "id": "culture-242",
+      "id": "culture-228",
       "title": "梨園《傾國之戀》當代傳奇劇場",
       "category": "演出",
       "district": "中正區",
@@ -3889,7 +3665,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-243",
+      "id": "culture-229",
       "title": "國光劇團2026《永恆時尚：小雪》演出",
       "category": "演出",
       "district": "士林區",
@@ -3897,7 +3673,7 @@
       "address": "臺北市士林區文林路751號",
       "lat": 25.1022766,
       "lng": 121.5197787,
-      "startDate": "2026-12-13",
+      "startDate": "2026-12-19",
       "endDate": "2026-12-20",
       "description": "",
       "fee": "付費",
@@ -3905,23 +3681,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-244",
-      "title": "《當時光起舞》臺北市中山堂90週年紀念演出",
-      "category": "演出",
-      "district": "中正區",
-      "location": "臺北市中山堂中正廳",
-      "address": "臺北市中正區延平南路98號",
-      "lat": 25.0425041,
-      "lng": 121.5103541,
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "description": "",
-      "fee": "付費",
-      "url": "",
-      "source": "culture.tw"
-    },
-    {
-      "id": "culture-245",
+      "id": "culture-230",
       "title": "【TCO】三韻流芳",
       "category": "演出",
       "district": "中正區",
@@ -3937,23 +3697,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-246",
-      "title": "裸（R.O.D）劇團習作（二）《Not Today》",
-      "category": "演出",
-      "district": "中正區",
-      "location": "牯嶺街小劇場一樓實驗劇場",
-      "address": "臺北市中正區牯嶺街5巷2號",
-      "lat": 25.0317357,
-      "lng": 121.5153386,
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "description": "",
-      "fee": "付費",
-      "url": "",
-      "source": "culture.tw"
-    },
-    {
-      "id": "culture-247",
+      "id": "culture-231",
       "title": "不可能在一個晚上演完莎士比亞全集吧?",
       "category": "演出",
       "district": "中正區",
@@ -3961,7 +3705,7 @@
       "address": "臺北市中正區羅斯福路四段92號10樓",
       "lat": 25.013614643862443,
       "lng": 121.53490207369424,
-      "startDate": "2026-12-13",
+      "startDate": "2026-12-18",
       "endDate": "2026-12-20",
       "description": "",
       "fee": "付費",
@@ -3969,7 +3713,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-248",
+      "id": "culture-232",
       "title": "《地球人遇見小王子》",
       "category": "演出",
       "district": "中正區",
@@ -3985,7 +3729,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-249",
+      "id": "culture-233",
       "title": "盜火劇團 權力首部曲《椅仔》",
       "category": "演出",
       "district": "中正區",
@@ -4001,23 +3745,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-250",
-      "title": "烏貓戲出《燈殼樓的委託-小戲蟲拜先生》",
-      "category": "演出",
-      "district": "大同區",
-      "location": "大稻埕戲苑曲藝場",
-      "address": "臺北市大同區迪化街一段21號8樓",
-      "lat": 25.0552408,
-      "lng": 121.5103053,
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "description": "",
-      "fee": "付費",
-      "url": "",
-      "source": "culture.tw"
-    },
-    {
-      "id": "culture-251",
+      "id": "culture-234",
       "title": "2027《梨園盛世》名角大匯演",
       "category": "演出",
       "district": "士林區",
@@ -4033,23 +3761,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-252",
-      "title": "國立臺灣大學戲劇學系2026學期製作《BIG LOVE》",
-      "category": "演出",
-      "district": "大安區",
-      "location": "臺灣大學藝文中心遊心劇場",
-      "address": "臺北市大安區羅斯福路四段1號臺灣大學禮賢樓B1",
-      "lat": 25.014656376535928,
-      "lng": 121.53812417236932,
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "description": "",
-      "fee": "付費",
-      "url": "",
-      "source": "culture.tw"
-    },
-    {
-      "id": "culture-253",
+      "id": "culture-235",
       "title": "《西門町一番地》2026年末歡樂場",
       "category": "演出",
       "district": "萬華區",
@@ -4065,7 +3777,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-254",
+      "id": "culture-236",
       "title": "2026辜公亮文教基金會 精演好老戲《巴山秀才》、南派《龍鳳呈祥》",
       "category": "演出",
       "district": "士林區",
@@ -4081,7 +3793,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-255",
+      "id": "culture-237",
       "title": "《Plaza Suite》好事多磨大飯店",
       "category": "演出",
       "district": "信義區",
@@ -4097,7 +3809,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-256",
+      "id": "culture-238",
       "title": "《烏秋—黑羽的斷翼者》動漫式武打音樂劇",
       "category": "演出",
       "district": "士林區",
@@ -4113,7 +3825,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-257",
+      "id": "culture-239",
       "title": "2026大觀國際表演藝術節 -【潮渡人之歌】",
       "category": "演出",
       "district": "中正區",
@@ -4129,23 +3841,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-258",
-      "title": "臺北城市科技大學演藝事業系2026冬季展演《微光之翼》",
-      "category": "演出",
-      "district": "中正區",
-      "location": "國立臺灣藝術教育館南海劇場",
-      "address": "臺北市中正區南海路47號",
-      "lat": 25.031736,
-      "lng": 121.5118362,
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "description": "",
-      "fee": "付費",
-      "url": "",
-      "source": "culture.tw"
-    },
-    {
-      "id": "culture-259",
+      "id": "culture-240",
       "title": "臺師大表藝系X碩士班畢業製作《舞告青春》原創音樂劇",
       "category": "演出",
       "district": "大安區",
@@ -4161,23 +3857,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-260",
-      "title": "四把椅子劇團《世界是舞台，那 Center Center 在哪裡？》——演員請上台",
-      "category": "演出",
-      "district": "中正區",
-      "location": "國家兩廳院實驗劇場",
-      "address": "臺北市中正區中山南路21-1號",
-      "lat": 25.035109625324957,
-      "lng": 121.51862076759792,
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "description": "",
-      "fee": "付費",
-      "url": "",
-      "source": "culture.tw"
-    },
-    {
-      "id": "culture-261",
+      "id": "culture-241",
       "title": "Re:密室遊戲",
       "category": "演出",
       "district": "士林區",
@@ -4193,7 +3873,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-262",
+      "id": "culture-242",
       "title": "他在星期一死去",
       "category": "演出",
       "district": "中正區",
@@ -4209,7 +3889,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-263",
+      "id": "culture-243",
       "title": "一個人快樂藝術節",
       "category": "演出",
       "district": "中正區",
@@ -4225,7 +3905,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-264",
+      "id": "culture-244",
       "title": "【讀劇匯】音樂劇《刻在你心底的名字》讀劇演出",
       "category": "演出",
       "district": "大安區",
@@ -4241,7 +3921,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-265",
+      "id": "culture-245",
       "title": "【讀劇匯】音樂劇《找死俱樂部》讀劇演出",
       "category": "演出",
       "district": "大安區",
@@ -4257,7 +3937,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-266",
+      "id": "culture-246",
       "title": "【讀劇匯】音樂劇《反攻！反攻！下一位偉人請就位》",
       "category": "演出",
       "district": "大安區",
@@ -4273,7 +3953,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-267",
+      "id": "culture-247",
       "title": "再一次，聽覺劇場高歌進擊!《抒情詩》",
       "category": "演出",
       "district": "大同區",
@@ -4289,7 +3969,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-268",
+      "id": "culture-248",
       "title": "00：00特殊行動：盜走巴別塔",
       "category": "演出",
       "district": "中正區",
@@ -4305,7 +3985,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-269",
+      "id": "culture-249",
       "title": "塵埃雨劇場Ｘ童偉格《地下神》讀劇演出",
       "category": "演出",
       "district": "中正區",
@@ -4321,23 +4001,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-270",
-      "title": "1997劇團《暗殺少女的告白習作》讀劇演出",
-      "category": "演出",
-      "district": "松山區",
-      "location": "台北偶戲館黑箱劇場",
-      "address": "臺北市松山區市民大道五段99號4樓",
-      "lat": 25.0477411,
-      "lng": 121.5613359,
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "description": "",
-      "fee": "付費",
-      "url": "",
-      "source": "culture.tw"
-    },
-    {
-      "id": "culture-271",
+      "id": "culture-250",
       "title": "原創馬戲音樂劇《腳不落地的孩子》",
       "category": "演出",
       "district": "士林區",
@@ -4353,7 +4017,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-272",
+      "id": "culture-251",
       "title": "2027社會共製計劃-《甦醒—Newborn, Or Reprise.》《戲人》《房門前的一把手槍》",
       "category": "演出",
       "district": "松山區",
@@ -4369,7 +4033,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-273",
+      "id": "culture-252",
       "title": "大可創藝《富都青年》音樂劇讀劇版",
       "category": "演出",
       "district": "士林區",
@@ -4385,7 +4049,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-274",
+      "id": "culture-253",
       "title": "《N°E°W°S°》新意象特技劇場－大學班畢業製作",
       "category": "演出",
       "district": "文山區",
@@ -4401,7 +4065,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-275",
+      "id": "culture-254",
       "title": "【表演工作坊】《躲在角落說相聲》",
       "category": "演出",
       "district": "大安區",
@@ -4417,7 +4081,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-276",
+      "id": "culture-255",
       "title": "春雨漫才《新歌加精選》",
       "category": "演出",
       "district": "中山區",
@@ -4433,23 +4097,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-277",
-      "title": "2026關渡藝術節戲劇學院冬季公演《城堡裡的公主》《梁祝的繼承者們》",
-      "category": "演出",
-      "district": "北投區",
-      "location": "國立臺北藝術大學戲劇廳",
-      "address": "臺北市北投區學園路1號",
-      "lat": 25.1319315509446,
-      "lng": 121.469734695503,
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "description": "",
-      "fee": "付費",
-      "url": "",
-      "source": "culture.tw"
-    },
-    {
-      "id": "culture-278",
+      "id": "culture-256",
       "title": "《我是馬小克：世界暫停五分鐘》",
       "category": "演出",
       "district": "士林區",
@@ -4465,7 +4113,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-279",
+      "id": "culture-257",
       "title": "2027同黨劇團《灰男孩》",
       "category": "演出",
       "district": "士林區",
@@ -4481,7 +4129,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-280",
+      "id": "culture-258",
       "title": "第五屆搞笑對抗賽-投打對決",
       "category": "演出",
       "district": "南港區",
@@ -4497,7 +4145,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-281",
+      "id": "culture-259",
       "title": "國立臺灣藝術大學戲劇學系進修學士班113級班級展演《瘋狂年代》",
       "category": "演出",
       "district": "中正區",
@@ -4513,7 +4161,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-282",
+      "id": "culture-260",
       "title": "三王京彩會名伶 安捷盛會-京、豫、歌仔戲之公益匯演",
       "category": "演出",
       "district": "大同區",
@@ -4529,7 +4177,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-283",
+      "id": "culture-261",
       "title": "國立臺灣藝術大學日間部戲劇學系百拾参級班級展演《城堡裡的公主》",
       "category": "演出",
       "district": "中正區",
@@ -4545,7 +4193,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-284",
+      "id": "culture-262",
       "title": "乾淨的這群人",
       "category": "演出",
       "district": "中山區",
@@ -4561,7 +4209,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-285",
+      "id": "culture-263",
       "title": "【掌中戲】臺北木偶劇團《天寶圖》",
       "category": "演出",
       "district": "大同區",
@@ -4577,7 +4225,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-286",
+      "id": "culture-264",
       "title": "【TCO】櫻蓮小姊妹—有阿姊的地方，就是家",
       "category": "演出",
       "district": "中正區",
@@ -4593,7 +4241,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-287",
+      "id": "culture-265",
       "title": "客家戲《月落凡塵》",
       "category": "演出",
       "district": "中正區",
@@ -4609,7 +4257,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-288",
+      "id": "culture-266",
       "title": "元泰劇坊《濁世金蓮》",
       "category": "演出",
       "district": "大同區",
@@ -4625,7 +4273,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-289",
+      "id": "culture-267",
       "title": "2027TIFA 莎士比亞的妹妹們的劇團《委託創作》",
       "category": "演出",
       "district": "中正區",
@@ -4641,7 +4289,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-290",
+      "id": "culture-268",
       "title": "2027TIFA 提亞戈．羅提吉斯《心際效應》",
       "category": "演出",
       "district": "中正區",
@@ -4657,7 +4305,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-291",
+      "id": "culture-269",
       "title": "2027TIFA 提亞戈．羅提吉斯《銘記在心》",
       "category": "演出",
       "district": "中正區",
@@ -4673,7 +4321,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-292",
+      "id": "culture-270",
       "title": "2027TIFA 四把椅子劇團《三月的某五天》",
       "category": "演出",
       "district": "中正區",
@@ -4689,7 +4337,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-293",
+      "id": "culture-271",
       "title": "2027TIFA 五藝中心《漢都亞的碎片》",
       "category": "演出",
       "district": "中正區",
@@ -4705,7 +4353,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-294",
+      "id": "culture-272",
       "title": "2027TIFA 陳品蓉 ╳ 阿希．卡魯納哈蘭《太陽依舊升起》",
       "category": "演出",
       "district": "中正區",
@@ -4721,7 +4369,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-295",
+      "id": "culture-273",
       "title": "馬戲交藝場｜新作發表暨國際交流媒合平台",
       "category": "演出",
       "district": "內湖區",
@@ -4737,7 +4385,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-296",
+      "id": "culture-274",
       "title": "果陀劇場《人生清理員》暖心舞台劇",
       "category": "演出",
       "district": "松山區",
@@ -4753,7 +4401,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-297",
+      "id": "culture-275",
       "title": "動見体Ｘ紀蔚然《走入那良夜》",
       "category": "演出",
       "district": "中正區",
@@ -4769,7 +4417,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-298",
+      "id": "culture-276",
       "title": "面白放送",
       "category": "演出",
       "district": "大安區",
@@ -4785,7 +4433,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-299",
+      "id": "culture-277",
       "title": "《有你的所在》人間條件音樂劇 讀劇音樂會",
       "category": "演出",
       "district": "大安區",
@@ -4801,7 +4449,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-300",
+      "id": "culture-278",
       "title": "C MUSICAL韓國授權音樂劇《黑黑的宅邸裡究竟住著誰？》",
       "category": "演出",
       "district": "士林區",
@@ -4817,7 +4465,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-301",
+      "id": "culture-279",
       "title": "國光劇團2027【永恆時尚：春分】演出",
       "category": "演出",
       "district": "士林區",
@@ -4833,23 +4481,23 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-302",
-      "title": "《Amor Místico—迷靈之戀》精靈幻舞舞團",
+      "id": "culture-280",
+      "title": "音樂劇《臣妾做不到》讀劇演出",
       "category": "演出",
-      "district": "中正區",
-      "location": "板橋放送所 CLT 戲劇館",
-      "address": "新北市板橋區民族路130巷67號",
-      "lat": 25.00767632170809,
-      "lng": 121.4645735232752,
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
+      "district": "中山區",
+      "location": "禾禾文化空間",
+      "address": "臺北市中山區南京東路三段9號4樓",
+      "lat": 25.052180815180147,
+      "lng": 121.53741118963288,
+      "startDate": "2027-02-20",
+      "endDate": "2027-02-21",
       "description": "",
       "fee": "付費",
       "url": "",
       "source": "culture.tw"
     },
     {
-      "id": "culture-303",
+      "id": "culture-281",
       "title": "小事製作 2026《年度製作》",
       "category": "演出",
       "district": "萬華區",
@@ -4865,7 +4513,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-304",
+      "id": "culture-282",
       "title": "2026 8th 漂鳥舞蹈平台｜三天六場國際精選舞作",
       "category": "演出",
       "district": "士林區",
@@ -4881,7 +4529,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-305",
+      "id": "culture-283",
       "title": "2027 台日國際交流芭蕾 Gala",
       "category": "演出",
       "district": "中正區",
@@ -4897,7 +4545,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-306",
+      "id": "culture-284",
       "title": "時光之匣：收藏我們的每一段舞動",
       "category": "演出",
       "district": "文山區",
@@ -4913,7 +4561,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-307",
+      "id": "culture-285",
       "title": "飛天舞集《歲時令：天地書》原創舞蹈公演",
       "category": "演出",
       "district": "中正區",
@@ -4929,7 +4577,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-308",
+      "id": "culture-286",
       "title": "余余劇場2026年度製作《她說她要自己去買花》",
       "category": "演出",
       "district": "中正區",
@@ -4945,7 +4593,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-309",
+      "id": "culture-287",
       "title": "黃翊工作室＋《此生｜身音》雙舞作",
       "category": "演出",
       "district": "士林區",
@@ -4961,7 +4609,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-310",
+      "id": "culture-288",
       "title": "國立台北藝術大學 易元 X 林韋萱《倒流夜》",
       "category": "演出",
       "district": "北投區",
@@ -4977,23 +4625,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-311",
-      "title": "國立臺北藝術大學舞蹈學院2026歲末展演【絮語】",
-      "category": "演出",
-      "district": "北投區",
-      "location": "國立臺北藝術大學舞蹈廳",
-      "address": "臺北市北投區學園路1號",
-      "lat": 25.1319426267538,
-      "lng": 121.469581622551,
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "description": "",
-      "fee": "付費",
-      "url": "",
-      "source": "culture.tw"
-    },
-    {
-      "id": "culture-312",
+      "id": "culture-289",
       "title": "首督芭蕾35季創作《情書》",
       "category": "演出",
       "district": "中正區",
@@ -5009,7 +4641,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-313",
+      "id": "culture-290",
       "title": "《爵醒》Alex Wang 第一屆爵士舞展-聯合呈現",
       "category": "演出",
       "district": "信義區",
@@ -5025,7 +4657,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-314",
+      "id": "culture-291",
       "title": "《時光迴響》",
       "category": "演出",
       "district": "大安區",
@@ -5041,7 +4673,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-315",
+      "id": "culture-292",
       "title": "【歐陽慧珍舞蹈團】40週年盛大公演-四十風華",
       "category": "演出",
       "district": "中正區",
@@ -5057,7 +4689,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-316",
+      "id": "culture-293",
       "title": "創作芭蕾《2027點子鞋》",
       "category": "演出",
       "district": "中正區",
@@ -5073,7 +4705,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-317",
+      "id": "culture-294",
       "title": "2027焦點舞團《狂花》",
       "category": "演出",
       "district": "北投區",
@@ -5089,7 +4721,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-318",
+      "id": "culture-295",
       "title": "2027國標舞亞巡賽-臺北公開賽",
       "category": "演出",
       "district": "松山區",
@@ -5105,7 +4737,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-319",
+      "id": "culture-296",
       "title": "【TCO】壹—一場關於生命流轉的原創舞蹈劇場",
       "category": "演出",
       "district": "中正區",
@@ -5121,7 +4753,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-320",
+      "id": "culture-297",
       "title": "2027TIFA 舞蹈空間 ✕ 伊凡．沛瑞茲《死神與少女》",
       "category": "演出",
       "district": "中正區",
@@ -5137,7 +4769,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-321",
+      "id": "culture-298",
       "title": "2027TIFA 王宇光《逆行》",
       "category": "演出",
       "district": "中正區",
@@ -5153,7 +4785,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-322",
+      "id": "culture-299",
       "title": "2027TIFA 莉亞．羅提吉斯 《萬物皆靈》",
       "category": "演出",
       "district": "中正區",
@@ -5169,7 +4801,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-323",
+      "id": "culture-300",
       "title": "2027TIFA 哈希德．烏蘭登《無常之境》",
       "category": "演出",
       "district": "中正區",
@@ -5185,7 +4817,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-324",
+      "id": "culture-301",
       "title": "2027TIFA 布拉瑞揚舞團《我．我們》第三部曲",
       "category": "演出",
       "district": "中正區",
@@ -5201,7 +4833,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-325",
+      "id": "culture-302",
       "title": "水影舞集2026創新製作《水書先生》The Soul of Water階段性呈現",
       "category": "演出",
       "district": "中正區",
@@ -5217,7 +4849,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-326",
+      "id": "culture-303",
       "title": "2026管風琴推廣音樂會《暖冬之聲》",
       "category": "體驗活動",
       "district": "中正區",
@@ -5233,7 +4865,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-327",
+      "id": "culture-304",
       "title": "誠品親子音樂劇《阿卡的兒歌大冒險》三部曲—時光旅行篇",
       "category": "體驗活動",
       "district": "信義區",
@@ -5249,7 +4881,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-328",
+      "id": "culture-305",
       "title": "音樂故事劇《陽光魔毯歷險記～一千零一個聖誕夜》",
       "category": "體驗活動",
       "district": "信義區",
@@ -5265,7 +4897,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-329",
+      "id": "culture-306",
       "title": "白雪的奇幻邀請函",
       "category": "體驗活動",
       "district": "中正區",
@@ -5281,7 +4913,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-330",
+      "id": "culture-307",
       "title": "米特動物樂園 X 動物警探達克比《達克比出任務：樂園怪蛋事件》",
       "category": "體驗活動",
       "district": "信義區",
@@ -5297,7 +4929,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-331",
+      "id": "culture-308",
       "title": "第53屆Yamaha 兒童創作曲全國發表會",
       "category": "體驗活動",
       "district": "南港區",
@@ -5313,7 +4945,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-332",
+      "id": "culture-309",
       "title": "小羊圍爐｜2027臺灣戲曲中心年節活動",
       "category": "體驗活動",
       "district": "士林區",
@@ -5329,7 +4961,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-333",
+      "id": "culture-310",
       "title": "成長文教基金會附設鞋子兒童實驗劇團《老鼠娶親》",
       "category": "體驗活動",
       "district": "文山區",
@@ -5345,7 +4977,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-334",
+      "id": "culture-311",
       "title": "《小小音樂大師課》孩子們的冬季交響樂・臺北",
       "category": "體驗活動",
       "district": "中正區",
@@ -5361,7 +4993,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-335",
+      "id": "culture-312",
       "title": "文山劇場2027年《親子玩藝》活動系列",
       "category": "體驗活動",
       "district": "文山區",
@@ -5377,7 +5009,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-336",
+      "id": "culture-313",
       "title": "張正傑親子音樂會",
       "category": "體驗活動",
       "district": "中正區",
@@ -5393,7 +5025,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-337",
+      "id": "culture-314",
       "title": "米特動物樂園《表演廳的秘密》",
       "category": "體驗活動",
       "district": "中正區",
@@ -5409,7 +5041,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-338",
+      "id": "culture-315",
       "title": "VR：雲在兩千米",
       "category": "展覽",
       "district": "中正區",
@@ -5417,7 +5049,7 @@
       "address": "新北市新莊區文藝路2號",
       "lat": 25.0563088,
       "lng": 121.4473199,
-      "startDate": "2026-12-13",
+      "startDate": "2026-12-16",
       "endDate": "2026-12-20",
       "description": "",
       "fee": "付費",
@@ -5425,7 +5057,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-339",
+      "id": "culture-316",
       "title": "坂本龍一｜觀音・聽時",
       "category": "展覽",
       "district": "中山區",
@@ -5433,7 +5065,7 @@
       "address": "臺北市中山區圓山里中山北路三段181號",
       "lat": 25.072339,
       "lng": 121.524411,
-      "startDate": "2026-12-13",
+      "startDate": "2026-12-15",
       "endDate": "2027-02-14",
       "description": "",
       "fee": "付費",
@@ -5441,7 +5073,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-340",
+      "id": "culture-317",
       "title": "互動VR劇場《EOL. 亡者方舟》",
       "category": "展覽",
       "district": "中正區",
@@ -5457,7 +5089,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-341",
+      "id": "culture-318",
       "title": "2026【唱 我們的歌 流行音樂故事展】",
       "category": "展覽",
       "district": "南港區",
@@ -5473,7 +5105,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-342",
+      "id": "culture-319",
       "title": "「觸見陶光-用雙手感受陶藝之美」常態展",
       "category": "展覽",
       "district": "中正區",
@@ -5489,7 +5121,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-343",
+      "id": "culture-320",
       "title": "喜閱網專區書展",
       "category": "展覽",
       "district": "中正區",
@@ -5505,7 +5137,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-344",
+      "id": "culture-321",
       "title": "寶可夢 × 工藝展：美與匠心的綺趣相遇",
       "category": "展覽",
       "district": "信義區",
@@ -5521,7 +5153,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-345",
+      "id": "culture-322",
       "title": "現代藝術百年：莫內到馬諦斯-托雷多美術館珍藏展II",
       "category": "展覽",
       "district": "信義區",
@@ -5537,7 +5169,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-346",
+      "id": "culture-323",
       "title": "藝教紀元—水墨藝術教育暨黃光男教授創作特展",
       "category": "展覽",
       "district": "中正區",
@@ -5553,7 +5185,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-347",
+      "id": "culture-324",
       "title": "《最強台灣媽——媽祖文化展》",
       "category": "展覽",
       "district": "中山區",
@@ -5569,7 +5201,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-348",
+      "id": "culture-325",
       "title": "流光藝境",
       "category": "展覽",
       "district": "信義區",
@@ -5585,7 +5217,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-349",
+      "id": "culture-326",
       "title": "膽大黨 Animation Works展",
       "category": "展覽",
       "district": "中正區",
@@ -5601,7 +5233,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-350",
+      "id": "culture-327",
       "title": "排球少年!!動畫10週年紀念展 IMMERSIVE EXHIBITION",
       "category": "展覽",
       "district": "信義區",
@@ -5617,7 +5249,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-351",
+      "id": "culture-328",
       "title": "2026《社區共享．歡樂無限》繪畫得獎作品定點展覽",
       "category": "展覽",
       "district": "中正區",
@@ -5633,7 +5265,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-352",
+      "id": "culture-329",
       "title": "人間有味是清歡",
       "category": "展覽",
       "district": "中正區",
@@ -5649,7 +5281,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-353",
+      "id": "culture-330",
       "title": "2026北藝散步：士林街區導覽",
       "category": "體驗活動",
       "district": "士林區",
@@ -5665,7 +5297,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-354",
+      "id": "culture-331",
       "title": "2027北藝散步：士林街區導覽",
       "category": "體驗活動",
       "district": "士林區",
@@ -5681,7 +5313,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-355",
+      "id": "culture-332",
       "title": "2026戲劇獎人物講座｜燈光與舞臺的相愛相殺",
       "category": "體驗活動",
       "district": "士林區",
@@ -5697,7 +5329,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-356",
+      "id": "culture-333",
       "title": "2026戲劇獎人物講座｜衣服之外，角色之間：服裝造型裡的創作與想像",
       "category": "體驗活動",
       "district": "士林區",
@@ -5713,23 +5345,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-357",
-      "title": "河孃淚",
-      "category": "體驗活動",
-      "district": "中正區",
-      "location": "國家電影及視聽文化中心 一樓多功能室",
-      "address": "新北市新莊區文藝路2號",
-      "lat": 25.0563088,
-      "lng": 121.4473199,
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "description": "",
-      "fee": "付費",
-      "url": "",
-      "source": "culture.tw"
-    },
-    {
-      "id": "culture-358",
+      "id": "culture-334",
       "title": "啥都北管，台味加滿！— 百合花Lilium x 北管搖滾講唱會",
       "category": "體驗活動",
       "district": "士林區",
@@ -5745,7 +5361,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-359",
+      "id": "culture-335",
       "title": "2026 TPAC 音樂劇人才培訓計畫──導演與編舞實驗室 分享會",
       "category": "體驗活動",
       "district": "士林區",
@@ -5761,7 +5377,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-360",
+      "id": "culture-336",
       "title": "揮出精彩-第十屆陽光台北冬季指揮營成果發表",
       "category": "體驗活動",
       "district": "中正區",
@@ -5777,7 +5393,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-361",
+      "id": "culture-337",
       "title": "2027北藝生活｜《來吧！股東》年度餐敘",
       "category": "體驗活動",
       "district": "士林區",
@@ -5793,7 +5409,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-362",
+      "id": "culture-338",
       "title": "2027 北藝嚴選——玩家馬拉松",
       "category": "體驗活動",
       "district": "士林區",
@@ -5809,7 +5425,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-363",
+      "id": "culture-339",
       "title": "2027國家兩廳院-目擊者：看戲大隊 第一季 保證金繳交",
       "category": "體驗活動",
       "district": "中正區",
@@ -5825,7 +5441,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-364",
+      "id": "culture-340",
       "title": "【幕名而來】2027TIFA 莉亞．羅提吉斯《萬物皆靈》節目導覽",
       "category": "體驗活動",
       "district": "中正區",
@@ -5841,7 +5457,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-365",
+      "id": "culture-341",
       "title": "【幕名而來】2027TIFA 提亞戈．羅提吉斯《心際效應》節目導覽",
       "category": "體驗活動",
       "district": "中正區",
@@ -5857,23 +5473,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-366",
-      "title": "【府中15】紀錄片放映院《五輪物語》",
-      "category": "體驗活動",
-      "district": "中正區",
-      "location": "府中15",
-      "address": "新北市板橋區府中路15號B1",
-      "lat": 25.0093775,
-      "lng": 121.4596226,
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "description": "",
-      "fee": "付費",
-      "url": "",
-      "source": "culture.tw"
-    },
-    {
-      "id": "culture-367",
+      "id": "culture-342",
       "title": "【府中15】紀錄片放映院《一一：25周年4K經典修復版》",
       "category": "體驗活動",
       "district": "中正區",
@@ -5889,7 +5489,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-368",
+      "id": "culture-343",
       "title": "【府中15】紀錄片放映院《尋秦記》",
       "category": "體驗活動",
       "district": "中正區",
@@ -5905,7 +5505,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-369",
+      "id": "culture-344",
       "title": "【府中15】紀錄片放映院《戰火浮生錄 數位修復版》",
       "category": "體驗活動",
       "district": "中正區",
@@ -5921,7 +5521,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-370",
+      "id": "culture-345",
       "title": "【府中15】紀錄片放映院《單身動物園》",
       "category": "體驗活動",
       "district": "中正區",
@@ -5937,7 +5537,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-371",
+      "id": "culture-346",
       "title": "【府中15】紀錄片放映院《新浪潮》",
       "category": "體驗活動",
       "district": "中正區",
@@ -5953,7 +5553,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-372",
+      "id": "culture-347",
       "title": "【府中15】紀錄片放映院《人生海海》",
       "category": "體驗活動",
       "district": "中正區",
@@ -5969,7 +5569,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-373",
+      "id": "culture-348",
       "title": "【府中15】紀錄片放映院《看見台灣》",
       "category": "體驗活動",
       "district": "中正區",
@@ -5985,7 +5585,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-374",
+      "id": "culture-349",
       "title": "【府中15】紀錄片放映院《冠軍之路》",
       "category": "體驗活動",
       "district": "中正區",
@@ -6001,7 +5601,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-375",
+      "id": "culture-350",
       "title": "【府中15】紀錄片放映院《超人力霸王．起源》",
       "category": "體驗活動",
       "district": "中正區",
@@ -6017,7 +5617,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-376",
+      "id": "culture-351",
       "title": "【府中15】紀錄片放映院《世外》",
       "category": "體驗活動",
       "district": "中正區",
@@ -6033,7 +5633,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-377",
+      "id": "culture-352",
       "title": "【府中15】紀錄片放映院《夕陽西下 數位修復版》",
       "category": "體驗活動",
       "district": "中正區",
@@ -6049,7 +5649,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-378",
+      "id": "culture-353",
       "title": "【府中15】紀錄片放映院《嘰嘰王子：宇宙無敵》Feat.高雄市電影館",
       "category": "體驗活動",
       "district": "中正區",
@@ -6065,7 +5665,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-379",
+      "id": "culture-354",
       "title": "【府中15】紀錄片放映院《好奇寶貝方城市－法國新影像學院兒童動畫短片精選》Feat.高雄市電影館",
       "category": "體驗活動",
       "district": "中正區",
@@ -6081,7 +5681,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-380",
+      "id": "culture-355",
       "title": "【府中15】紀錄片放映院《蘿拉的魔法鋼琴》Feat.高雄市電影館",
       "category": "體驗活動",
       "district": "中正區",
@@ -6097,7 +5697,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-381",
+      "id": "culture-356",
       "title": "【府中15】紀錄片放映院《蹦蹦奇遇森友會》Feat.高雄市電影館",
       "category": "體驗活動",
       "district": "中正區",
@@ -6113,7 +5713,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-382",
+      "id": "culture-357",
       "title": "快樂腳",
       "category": "體驗活動",
       "district": "中正區",
@@ -6121,7 +5721,7 @@
       "address": "新北市新莊區文藝路2號",
       "lat": 25.0570576,
       "lng": 121.446101,
-      "startDate": "2026-12-13",
+      "startDate": "2026-12-25",
       "endDate": "2026-12-25",
       "description": "",
       "fee": "付費",
@@ -6129,7 +5729,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-383",
+      "id": "culture-358",
       "title": "喵的奇幻漂流",
       "category": "體驗活動",
       "district": "中正區",
@@ -6145,7 +5745,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-384",
+      "id": "culture-359",
       "title": "徵婚啟事（數位修復版）",
       "category": "體驗活動",
       "district": "中正區",
@@ -6153,7 +5753,7 @@
       "address": "新北市新莊區文藝路2號",
       "lat": 25.0570576,
       "lng": 121.446101,
-      "startDate": "2026-12-13",
+      "startDate": "2026-12-20",
       "endDate": "2026-12-27",
       "description": "",
       "fee": "付費",
@@ -6161,7 +5761,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-385",
+      "id": "culture-360",
       "title": "異星入境",
       "category": "體驗活動",
       "district": "中正區",
@@ -6169,7 +5769,7 @@
       "address": "新北市新莊區文藝路2號",
       "lat": 25.0570576,
       "lng": 121.446101,
-      "startDate": "2026-12-13",
+      "startDate": "2026-12-25",
       "endDate": "2026-12-25",
       "description": "",
       "fee": "付費",
@@ -6177,7 +5777,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-386",
+      "id": "culture-361",
       "title": "接觸未來",
       "category": "體驗活動",
       "district": "中正區",
@@ -6193,7 +5793,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-387",
+      "id": "culture-362",
       "title": "第三類接觸",
       "category": "體驗活動",
       "district": "中正區",
@@ -6201,7 +5801,7 @@
       "address": "新北市新莊區文藝路2號",
       "lat": 25.0570576,
       "lng": 121.446101,
-      "startDate": "2026-12-13",
+      "startDate": "2026-12-25",
       "endDate": "2026-12-25",
       "description": "",
       "fee": "付費",
@@ -6209,7 +5809,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-388",
+      "id": "culture-363",
       "title": "蚵女",
       "category": "體驗活動",
       "district": "中正區",
@@ -6225,7 +5825,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-389",
+      "id": "culture-364",
       "title": "海浦春潮",
       "category": "體驗活動",
       "district": "中正區",
@@ -6241,7 +5841,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-390",
+      "id": "culture-365",
       "title": "禁海黑珍珠",
       "category": "體驗活動",
       "district": "中正區",
@@ -6257,7 +5857,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-391",
+      "id": "culture-366",
       "title": "女真珠王",
       "category": "體驗活動",
       "district": "中正區",
@@ -6273,7 +5873,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-392",
+      "id": "culture-367",
       "title": "男人之禁地",
       "category": "體驗活動",
       "district": "中正區",
@@ -6289,7 +5889,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-393",
+      "id": "culture-368",
       "title": "女與男",
       "category": "體驗活動",
       "district": "中正區",
@@ -6305,7 +5905,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-394",
+      "id": "culture-369",
       "title": "殘菊物語",
       "category": "體驗活動",
       "district": "中正區",
@@ -6321,7 +5921,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-395",
+      "id": "culture-370",
       "title": "國寶",
       "category": "體驗活動",
       "district": "中正區",
@@ -6337,7 +5937,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-396",
+      "id": "culture-371",
       "title": "慾海奇花",
       "category": "體驗活動",
       "district": "中正區",
@@ -6353,7 +5953,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-397",
+      "id": "culture-372",
       "title": "近乎正常 - 英國音樂劇現場",
       "category": "體驗活動",
       "district": "中正區",
@@ -6369,7 +5969,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-398",
+      "id": "culture-373",
       "title": "在車上",
       "category": "體驗活動",
       "district": "中山區",
@@ -6385,7 +5985,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-399",
+      "id": "culture-374",
       "title": "盲柳與沉睡的女人",
       "category": "體驗活動",
       "district": "中山區",
@@ -6401,7 +6001,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-400",
+      "id": "culture-375",
       "title": "燃燒烈愛",
       "category": "體驗活動",
       "district": "中山區",
@@ -6417,7 +6017,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-401",
+      "id": "culture-376",
       "title": "東尼瀧谷：4K數位修復版",
       "category": "體驗活動",
       "district": "中山區",
@@ -6433,7 +6033,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-402",
+      "id": "culture-377",
       "title": "遲到的藍調",
       "category": "體驗活動",
       "district": "中山區",
@@ -6449,7 +6049,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-403",
+      "id": "culture-378",
       "title": "碧娜．之後",
       "category": "體驗活動",
       "district": "中山區",
@@ -6465,7 +6065,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-404",
+      "id": "culture-379",
       "title": "PINA",
       "category": "體驗活動",
       "district": "中山區",
@@ -6481,7 +6081,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-405",
+      "id": "culture-380",
       "title": "夢幻舞神",
       "category": "體驗活動",
       "district": "中山區",
@@ -6497,7 +6097,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-406",
+      "id": "culture-381",
       "title": "生為藍調",
       "category": "體驗活動",
       "district": "中山區",
@@ -6513,7 +6113,7 @@
       "source": "culture.tw"
     },
     {
-      "id": "culture-407",
+      "id": "culture-382",
       "title": "二十支煙",
       "category": "體驗活動",
       "district": "中山區",
@@ -6625,20 +6225,20 @@
       "description": "2026《看見・環境生活節》，以「看見永續生活日常」為主題，結合環境紀錄片影展、永續市集、環境教育闖關與手作體驗，從影像欣賞、綠色消費到互動體驗，邀請民眾認識環境議題，將永續理念融入生活中的每一個選擇。"
     },
     {
-      "id": "accu-2610050738139489004470",
-      "title": "2026年 台灣美國威士忌文化嘉年華",
+      "id": "accu-2611130609423597237450",
+      "title": "2027 YLDAY 豐盛同行 | 公司官方場 (北/中/南)",
       "category": "展覽",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-13",
-      "location": "台灣台北市香堤大道",
-      "address": "台灣台北市香堤大道",
-      "district": "中正區",
-      "lat": 24.9870987,
-      "lng": 121.8611682,
+      "startDate": "2027-01-05",
+      "endDate": "2027-01-09",
+      "location": "台灣台北市信義區松仁路89號8樓",
+      "address": "台灣台北市信義區松仁路89號8樓",
+      "district": "信義區",
+      "lat": 25.0335,
+      "lng": 121.5678,
       "fee": "付費",
-      "url": "https://www.accupass.com/event/2610050738139489004470",
+      "url": "https://www.accupass.com/event/2611130609423597237450",
       "source": "accupass",
-      "description": "第三屆在台舉辦的「台灣美國威士忌文化嘉年華」，復刻肯塔基波本節的經典盛況，集結數十個美國威士忌品牌，現場提供核心酒款品酩體驗。從波本、裸麥、小麥、玉米到美國單一麥芽，一次喝遍多元風味，更有限量珍藏與特殊年份酒款，邀你感受美國威士忌的文化魅力與匠心工藝。"
+      "description": "以「喜歡就分享」為起點，透過 Young Living 精油與保健品的開箱體驗與交流，感受自然植萃融入生活的美好。從認識、體驗到分享，學習用簡單輕鬆的方式傳遞喜愛，讓更多人認識 Young Living、感受產品的美好，一起用好精油，過好生活！"
     },
     {
       "id": "accu-2609150120471007036200",
@@ -6753,38 +6353,6 @@
       "description": "她，不只是創業。\n她，也正在創造這個世界更多美好的可能。\n2027 HER MARKET｜她市集\n期待與妳，在松山文創園區相見。"
     },
     {
-      "id": "accu-2611110122262708075400",
-      "title": "聖誕頌歌｜花博環型廣場花海廣場",
-      "category": "市集",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-13",
-      "location": "台灣台北市中山區玉門街1號",
-      "address": "台灣台北市中山區玉門街1號",
-      "district": "中山區",
-      "lat": 25.0634,
-      "lng": 121.5326,
-      "fee": "付費",
-      "url": "https://www.accupass.com/event/2611110122262708075400",
-      "source": "accupass",
-      "description": "2026 花博公園・年度最大聖誕文化市集「當感謝進入祂的門，當讚美進入祂的院。」今年聖誕前夕，三個主內市集品牌首次攜手，於台北花博公園打造一場結合「信仰、愛、文化、聖誕」的大型戶外聖誕文化市集。"
-    },
-    {
-      "id": "accu-2612060710211768296525",
-      "title": "Gala gala market 嘎啦嘎啦室內市集",
-      "category": "市集",
-      "startDate": "2026-12-12",
-      "endDate": "2026-12-13",
-      "location": "台灣台北市中山區吉林路141號3樓",
-      "address": "台灣台北市中山區吉林路141號3樓",
-      "district": "中山區",
-      "lat": 25.0634,
-      "lng": 121.5326,
-      "fee": "付費",
-      "url": "https://www.accupass.com/event/2612060710211768296525",
-      "source": "accupass",
-      "description": "手作的溫暖永遠無法被取代。 提供都市人ㄧ個放假的好地方，喝杯咖啡、吃點甜點　看看這些職人的手作，也許也可以讓你發現自己心裡真正想做的事，喚起對手作的熱情。 ㄧ起在這週末吹著冷氣，慢慢舒服悠閒的逛市集！ 疫情後的市集，歡迎大家來親眼看見這些手作的美好！\n │ 插畫│市集│室內市集│文青│手創│手作│飾品│陶作"
-    },
-    {
       "id": "accu-2612090431311208127233",
       "title": "2026第三屆貓樂園冬日祈福華山創意市集",
       "category": "市集",
@@ -6817,6 +6385,22 @@
       "description": "2024年12月，貓樂園和眾多品牌完成了一場療癒且熱鬧的貓樂園市集。\n2025年12月，以冬日和風為主題，添加日本祭典感。\n2026年12月，擴大舉辦，持續打造全台獨一無二專屬貓奴文創市集。\n\n想和貓樂園一起擺攤，感受貓奴的熱情嗎?\n想將您的商品或手作、創意美味點心秀給貓奴們看嗎?\n若您有興趣參加12/26(六)、12/27(日)的貓樂園冬日和風華山市集\n趕快加入我們，免費入場。"
     },
     {
+      "id": "accu-2612120836161495975459",
+      "title": "嘎啦嘎啦室內市集｜ 天台上的聖誕節 ",
+      "category": "市集",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-20",
+      "location": "台灣台北市中山區吉林路141號3樓",
+      "address": "台灣台北市中山區吉林路141號3樓",
+      "district": "中山區",
+      "lat": 25.0634,
+      "lng": 121.5326,
+      "fee": "付費",
+      "url": "https://www.accupass.com/event/2612120836161495975459",
+      "source": "accupass",
+      "description": "一年又一年，聖誕節總有辦法讓平凡的日子多了一個值得期待的理由。\n\n也許是為了交換一份禮物，也許是想念某個好久不見的人，又或者只是想找個地方，和朋友坐下來聊聊最近的生活。那些平時總說著「改天約」的見面，好像終於有了一個剛剛好的理由。\n\n今年，我們依然把天台留給聖誕節。準備了各種充滿心意的手作小物，也替自己挑選一點生活裡的小小驚喜。\n\n期待今年冬天，再次與你在吉林路的天台相見，一起度過這個溫暖的聖誕節"
+    },
+    {
       "id": "accu-2611280548081132447043",
       "title": "稻埕食光漫步小市集-12月冬日市集",
       "category": "市集",
@@ -6847,6 +6431,38 @@
       "url": "https://www.accupass.com/event/2611170659351538387184",
       "source": "accupass",
       "description": "當城市逐漸入夜，聖誕的魔法才正要開始！「聖誕夜未眠」以星光、燈飾與冬日夜晚為主題，集結特色美食、風格選物、文創手作及節慶好物，打造充滿驚喜的聖誕夜間市集。邀請民眾放慢腳步，在燈火交織的節慶氛圍中，尋找心儀好物、享受美食，度過一段不急著回家的聖誕時光。"
+    },
+    {
+      "id": "accu-2610180651561067686973",
+      "title": "稻埕食光漫步小市集-12月冬日聖誕市集(攤位招募)",
+      "category": "市集",
+      "startDate": "2026-09-27",
+      "endDate": "2026-12-24",
+      "location": "台灣台北市大同區迪化街一段296號",
+      "address": "台灣台北市大同區迪化街一段296號",
+      "district": "大同區",
+      "lat": 25.0634,
+      "lng": 121.5133,
+      "fee": "付費",
+      "url": "https://www.accupass.com/event/2610180651561067686973",
+      "source": "accupass",
+      "description": "歡迎來到稻埕食光漫步小市集，這裡是連結1923年代與2023年代米穀產業的時空創生所，2023年度大稻埕北段將以大稻埕葉晋發商號為起點，期望以透過主題式市集、網路行銷加值服務等形式，打造專屬稻埕北的新市集印象。"
+    },
+    {
+      "id": "accu-2610180715504122862770",
+      "title": "稻埕食光漫步小市集-12月親子二手市集 (攤位招募)",
+      "category": "市集",
+      "startDate": "2026-08-08",
+      "endDate": "2026-12-24",
+      "location": "台灣台北市大同區迪化街一段296號",
+      "address": "台灣台北市大同區迪化街一段296號",
+      "district": "大同區",
+      "lat": 25.0634,
+      "lng": 121.5133,
+      "fee": "付費",
+      "url": "https://www.accupass.com/event/2610180715504122862770",
+      "source": "accupass",
+      "description": "歡迎來到稻埕食光漫步小市集，這裡是連結1923年代與2023年代米穀產業的時空創生所，2023年度大稻埕北段將以大稻埕葉晋發商號為起點，期望以透過主題式市集、網路行銷加值服務等形式，打造專屬稻埕北的新市集印象。"
     },
     {
       "id": "accu-2612080654462076470396",
@@ -6911,6 +6527,22 @@
       "url": "https://www.accupass.com/event/2612070738162113697348",
       "source": "accupass",
       "description": "這一天，「府中大戲院」將在展場隆重開演！戲劇角色會突然現身快閃，把電影院的記憶搬到你眼前。邀請你跟著慾望劇團的演員走進戲裡，重回熱鬧滾滾的老時光，搶先感受電影院的日常魔法。"
+    },
+    {
+      "id": "accu-2611291044061328315463",
+      "title": "A Half Sugar Christmas｜聖誕大餐・交友聚會【至官網報名】",
+      "category": "快閃店",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-15",
+      "location": "台灣台北市大同區南京西路239巷",
+      "address": "台灣台北市大同區南京西路239巷",
+      "district": "大同區",
+      "lat": 25.0634,
+      "lng": 121.5133,
+      "fee": "付費",
+      "url": "https://www.accupass.com/event/2611291044061328315463",
+      "source": "accupass",
+      "description": "Half Sugar 聖誕特別場｜12/15（二）在台北大同區「此室 The Place」開一間快閃客廳。下午 14:00 開門，可以看書、做手作書籤、吃零食喝熱可可，一個人來也很自在。晚上 18:30 變身 Christmas Social Club，有辛拉麵自助吧，還有社交遊戲。我們會依照小測驗幫你安排同桌的人，跟新朋友一起過聖誕節。報名請到 Half Sugar 官網。"
     },
     {
       "id": "accu-2611240427161677421959",
@@ -7025,6 +6657,22 @@
       "description": "你是否覺得美食無極限？在三重埔，你將會找到答案！三重埔是來自各縣市北漂工作人們的聚集地，這裡融合了多樣的飲食習慣和文化，形成了豐富多元的美食天堂。讓我們從在地美食出發，深入了解三重的文史和風土民情，體驗真正當地飲食的無限魅力。"
     },
     {
+      "id": "accu-2612090239238122178250",
+      "title": "IN東門·美食品旅 01/30",
+      "category": "美食活動",
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-30",
+      "location": "台灣台北市捷運東門站2號出口",
+      "address": "台灣台北市捷運東門站2號出口",
+      "district": "中正區",
+      "lat": 25.0324,
+      "lng": 121.5198,
+      "fee": "付費",
+      "url": "https://www.accupass.com/event/2612090239238122178250",
+      "source": "accupass",
+      "description": "想用味蕾探索台北的食事？這趟活動帶你從東門市場的百年人情味，走進永康街的國際級美食天堂，壓軸以川揚功夫菜劃下完美句點！台味、中式、東南亞、草根港式和經典甜品一次滿足，讓你流連忘返，回味無窮。"
+    },
+    {
       "id": "accu-2610210813501695927931",
       "title": "2027青田藝集美食講座_楊馥如:【義大利穿越食堂：歷史復刻名菜端上桌】】 (春季場)",
       "category": "美食活動",
@@ -7057,22 +6705,6 @@
       "description": "12 月｜羅馬人吃什麼？古羅馬餐桌：走進古羅馬人的日常與宴席，認識帝國時代的飲食風尚。\n\n1 月｜中世紀人吃什麼？修道院餐桌：從修道院的飲食規範與生活節奏，探索中世紀的餐桌文化。"
     },
     {
-      "id": "accu-2612090239238122178250",
-      "title": "IN東門·美食品旅 01/30",
-      "category": "美食活動",
-      "startDate": "2027-01-30",
-      "endDate": "2027-01-30",
-      "location": "台灣台北市捷運東門站2號出口",
-      "address": "台灣台北市捷運東門站2號出口",
-      "district": "中正區",
-      "lat": 25.0324,
-      "lng": 121.5198,
-      "fee": "付費",
-      "url": "https://www.accupass.com/event/2612090239238122178250",
-      "source": "accupass",
-      "description": "想用味蕾探索台北的食事？這趟活動帶你從東門市場的百年人情味，走進永康街的國際級美食天堂，壓軸以川揚功夫菜劃下完美句點！台味、中式、東南亞、草根港式和經典甜品一次滿足，讓你流連忘返，回味無窮。"
-    },
-    {
       "id": "accu-2611260458501635089664",
       "title": "🍽️【台北美食】米其林饗宴社交試煉：高品味異性 ✕ 高質感美食（女性專屬體驗）",
       "category": "體驗活動",
@@ -7101,22 +6733,6 @@
       "lng": 121.5198,
       "fee": "付費",
       "url": "https://www.accupass.com/event/2610231118568653164260",
-      "source": "accupass",
-      "description": "靈動長笛與溫潤大提琴在《胡桃鉗》中交織出繽紛的耶誕魔法；細膩明亮的小提琴奏起聖桑《天鵝》，陪醜小鴨迎向優雅蛻變；雙簧管與低音管，藉著一個《驚愕》的插曲打開兩個截然不同的世界；低音提琴化身葛利格〈山魔王的大廳〉愈來愈逼近的巨人腳步；洪亮的長號則吹響《威廉泰爾》，為龜兔賽跑熱鬧加油打氣！\n\n這個冬天，和孩子一起聽見柴可夫斯基的華麗夢幻、海頓的優雅幽默、葛利格描繪的奇幻風景，感受古典樂的千變萬化。"
-    },
-    {
-      "id": "accu-2610231130471151605972",
-      "title": "【小小音樂大師課】雙簧管 × 乞丐王子｜台北",
-      "category": "演出",
-      "startDate": "2027-02-20",
-      "endDate": "2027-02-21",
-      "location": "台灣台北市中正區北平東路30-1號2樓",
-      "address": "台灣台北市中正區北平東路30-1號2樓",
-      "district": "中正區",
-      "lat": 25.0324,
-      "lng": 121.5198,
-      "fee": "付費",
-      "url": "https://www.accupass.com/event/2610231130471151605972",
       "source": "accupass",
       "description": "靈動長笛與溫潤大提琴在《胡桃鉗》中交織出繽紛的耶誕魔法；細膩明亮的小提琴奏起聖桑《天鵝》，陪醜小鴨迎向優雅蛻變；雙簧管與低音管，藉著一個《驚愕》的插曲打開兩個截然不同的世界；低音提琴化身葛利格〈山魔王的大廳〉愈來愈逼近的巨人腳步；洪亮的長號則吹響《威廉泰爾》，為龜兔賽跑熱鬧加油打氣！\n\n這個冬天，和孩子一起聽見柴可夫斯基的華麗夢幻、海頓的優雅幽默、葛利格描繪的奇幻風景，感受古典樂的千變萬化。"
     },
@@ -7153,22 +6769,6 @@
       "description": "本場音樂會以婚姻與愛情為主題，特別選擇與婚約、未婚夫妻及婚姻相關的作品，從不同角度描繪愛情中的期待、喜悅與失落。普朗克《嬉笑姻緣》以六首歌曲呈現愛情關係中的細微情感；聖桑《鼓手的未婚妻》則描寫等待愛人歸來的未婚妻，展現婚約所承載的期待與思念。下半場選唱董尼才地《拉美墨的露琪亞》選粹，透過露琪亞與愛德加的愛情故事，呈現愛情、婚姻與命運交織下的複雜情感。三部作品雖然風格各異，卻都與「結合」及其背後的情"
     },
     {
-      "id": "accu-2609160805455629941370",
-      "title": "【A Soulful Christmas 聖誕音樂派對】   ~一場充滿靈魂與節奏的聖誕音樂會~   ",
-      "category": "演出",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "location": "台灣台北市青田街4-1號(5號對面)",
-      "address": "台灣台北市青田街4-1號(5號對面)",
-      "district": "中正區",
-      "lat": 25.0324,
-      "lng": 121.5198,
-      "fee": "付費",
-      "url": "https://www.accupass.com/event/2609160805455629941370",
-      "source": "accupass",
-      "description": "#青田藝集週末耶誕音樂美食夜:\"【A Soulful Christmas 聖誕音樂派對】\n由來自德國的男歌手兼吉他手、英國女主唱，以及台灣木箱鼓鼓手共同演出。透過男女雙主唱的聲音交織，以及吉他與木箱鼓的精彩搭配，三位來自不同文化背景的音樂家，將帶來一場充滿靈魂、節奏與節日氣息的聖誕音樂會。 在這場冬日音樂會，一同感受最真摯、最觸動靈魂的聖誕節的真諦---平安、愛與祝福。\n\"演出: 實習生樂團 \"\n"
-    },
-    {
       "id": "accu-2612080744481935342226",
       "title": "【My Musical Life｜功樂西洋歌唱班音樂會】",
       "category": "演出",
@@ -7185,6 +6785,38 @@
       "description": "🎤【My Musical Life｜功樂西洋歌唱班音樂會】🎶\n用歌聲交織經典旋律，以音樂點亮美好時光！\n一場融合經典西洋金曲與多元音樂風格的歌唱盛宴即將登場！\n本次音樂會精選多首膾炙人口的歌曲，包括《You Are My Best Friend》、《Proud of You》、《Saving All My Love for You》等經典作品，搭配舞蹈、合唱與樂器演出，呈現豐富多元的音樂饗宴。"
     },
     {
+      "id": "accu-2609160805455629941370",
+      "title": "【A Soulful Christmas 聖誕音樂派對】   ~一場充滿靈魂與節奏的聖誕音樂會~   ",
+      "category": "演出",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "location": "台灣台北市青田街4-1號(5號對面)",
+      "address": "台灣台北市青田街4-1號(5號對面)",
+      "district": "中正區",
+      "lat": 25.0324,
+      "lng": 121.5198,
+      "fee": "付費",
+      "url": "https://www.accupass.com/event/2609160805455629941370",
+      "source": "accupass",
+      "description": "#青田藝集週末耶誕音樂美食夜:\"【A Soulful Christmas 聖誕音樂派對】\n由來自德國的男歌手兼吉他手、英國女主唱，以及台灣木箱鼓鼓手共同演出。透過男女雙主唱的聲音交織，以及吉他與木箱鼓的精彩搭配，三位來自不同文化背景的音樂家，將帶來一場充滿靈魂、節奏與節日氣息的聖誕音樂會。 在這場冬日音樂會，一同感受最真摯、最觸動靈魂的聖誕節的真諦---平安、愛與祝福。\n\"演出: 實習生樂團 \"\n"
+    },
+    {
+      "id": "accu-2612070421161147422902",
+      "title": "花鈦 HuaTIME【Hello Again】2027 專場",
+      "category": "演出",
+      "startDate": "2027-01-31",
+      "endDate": "2027-01-31",
+      "location": "台灣台北市大安區文昌街130號2樓",
+      "address": "台灣台北市大安區文昌街130號2樓",
+      "district": "大安區",
+      "lat": 25.0264,
+      "lng": 121.5437,
+      "fee": "付費",
+      "url": "https://www.accupass.com/event/2612070421161147422902",
+      "source": "accupass",
+      "description": "經歷了2026 年的低潮，花鈦 HuaTIME 將在 2027 年帶著重新整理好的自己，再次與大家見面。\n\n「Hello Again」不只是一場個人專場，更是一段全新旅程的開始。\n\n透過 90 分鐘的現場演出，分享這些年來的音樂、故事與成長。\n\n漫長的黑夜過後，天就要亮了。"
+    },
+    {
       "id": "accu-2608260156461498682079",
       "title": "製作人親選優質演員養成班（金鐘級影視表演心法）",
       "category": "演出",
@@ -7199,22 +6831,6 @@
       "url": "https://www.accupass.com/event/2608260156461498682079",
       "source": "accupass",
       "description": "金鐘級影視表演心法\n別再憑「天份」賭試鏡，讓製作人真正看見你 \n由製作人和片場表演指導親自帶訓。\n優秀學員，\n將優先進入影視製作演員名單。"
-    },
-    {
-      "id": "accu-2611231005051017092742",
-      "title": "【兩廳院表演藝術圖書館主題展】坂本龍一｜時光複音",
-      "category": "演出",
-      "startDate": "2026-11-21",
-      "endDate": "2027-01-24",
-      "location": "台灣台北市中正區東門里中山南路21-1號",
-      "address": "台灣台北市中正區東門里中山南路21-1號",
-      "district": "中正區",
-      "lat": 25.0324,
-      "lng": 121.5198,
-      "fee": "付費",
-      "url": "https://www.accupass.com/event/2611231005051017092742",
-      "source": "accupass",
-      "description": "坂本龍一的音樂養成根基於古典音樂，他著迷巴哈的複音音樂，自詡為德布西再世，他遊走於不同領域，憑藉著對音樂的好奇心及熱情，坂本龍一的創作如一場場音樂實驗，展現對多元風格的敏銳直覺。\n透過坂本龍一留下的文字，我們得以一窺他生命中的音樂風景。展覽除了坂本龍一相關館藏，也精選了26位出現在坂本人生軌跡中的音樂家及作品，展出共約300件館藏。那些散落在他生命不同階段的音樂切片映照著他的作品，如同複音音樂中各"
     },
     {
       "id": "accu-2610180700292014451271",
@@ -7377,6 +6993,22 @@
       "description": "生活是一場漫長的織造，我們在日常的經緯裡，將所見、所想與所願，細細密密地編織成生命的面貌。\n本展覽呈現了藝術家歷年創作的完整軌跡。靈感起於一次異國的「土耳其一日遊」，當地地毯上交錯的古老紋樣與歲月線條，深深觸動了藝術家的創作神經。在藝術家的筆下，繪畫的筆觸轉化為地毯的絲線，織進了對自然的觀照、兒時的動漫記憶，以及深植於文化的風水符碼。這是一場將祝福與人生故事，在畫布上編織而成的視覺盛宴。"
     },
     {
+      "id": "accu-2612120933421887438222",
+      "title": "酒精流動畫",
+      "category": "動漫電玩",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "location": "台灣台北市大安區龍陣里復興南路二段200號6樓",
+      "address": "台灣台北市大安區龍陣里復興南路二段200號6樓",
+      "district": "大安區",
+      "lat": 25.0264,
+      "lng": 121.5437,
+      "fee": "付費",
+      "url": "https://www.accupass.com/event/2612120933421887438222",
+      "source": "accupass",
+      "description": "🌿 **Let It Flow｜酒精流動畫療癒**\n\n✨ 讓色彩流動，也讓心慢下來。\n\n有多久，沒有好好留一點時間給自己了？\n\n這次，邀請你暫時放下生活與工作的忙碌，透過酒精流動畫的藝術創作，讓色彩自由流動，也讓心情找到出口。\n\n在創作過程中，我們將搭配心情書寫與探索牌卡，覺察最近的內在狀態，重新與自己連結，為未來的自己留下新的啟發與期許。"
+    },
+    {
       "id": "accu-2609240455138762814240",
       "title": "🌟 2027 冬令營｜動畫創作營｜創作第一支有故事的動畫作品！",
       "category": "動漫電玩",
@@ -7407,22 +7039,6 @@
       "url": "https://www.accupass.com/event/2610150146273027876410",
       "source": "accupass",
       "description": "超過2000家全球知名企業正在使用的 AI 動畫軟體 Vyond——實體公開班來啦！Vyond 擁有獨特的 AI 生成動畫與影音素材、多種動畫風格以及上萬種模板素材，即使零基礎也能輕鬆上手，製作專業級的商業動畫！"
-    },
-    {
-      "id": "accu-2612120933421887438222",
-      "title": "酒精流動畫",
-      "category": "動漫電玩",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "location": "台灣台北市大安區龍陣里復興南路二段200號6樓",
-      "address": "台灣台北市大安區龍陣里復興南路二段200號6樓",
-      "district": "大安區",
-      "lat": 25.0264,
-      "lng": 121.5437,
-      "fee": "付費",
-      "url": "https://www.accupass.com/event/2612120933421887438222",
-      "source": "accupass",
-      "description": "🌿 **Let It Flow｜酒精流動畫療癒**\n\n✨ 讓色彩流動，也讓心慢下來。\n\n有多久，沒有好好留一點時間給自己了？\n\n這次，邀請你暫時放下生活與工作的忙碌，透過酒精流動畫的藝術創作，讓色彩自由流動，也讓心情找到出口。\n\n在創作過程中，我們將搭配心情書寫與探索牌卡，覺察最近的內在狀態，重新與自己連結，為未來的自己留下新的啟發與期許。"
     },
     {
       "id": "accu-2612030957152071653774",
@@ -7494,15 +7110,15 @@
       "category": "動漫電玩",
       "startDate": "2026-11-26",
       "endDate": "2027-01-31",
-      "location": "台灣台北市萬華區中華路一段 170-2 號",
-      "address": "台灣台北市萬華區中華路一段 170-2 號",
-      "district": "萬華區",
-      "lat": 25.0344,
-      "lng": 121.4997,
+      "location": "台灣台北市＊每場次講座地點詳見報名頁面＊",
+      "address": "台灣台北市＊每場次講座地點詳見報名頁面＊",
+      "district": "中正區",
+      "lat": 25.0324,
+      "lng": 121.5198,
       "fee": "付費",
       "url": "https://www.accupass.com/event/2611171429055779984210",
       "source": "accupass",
-      "description": "邀請「第17屆金漫獎」入圍暨得獎者擔任講師，透過主題講座及跨域對談，分享漫畫創作歷程、題材發想、美學表現與實務經驗，並串聯全臺特色藝文場館、書店及漫畫相關場域辦理推廣活動，促進創作者與讀者交流，擴大臺灣原創漫畫之推廣觸及，展現臺灣漫畫多元且豐富的創作能量。"
+      "description": "邀請「第17屆金漫獎」入圍暨得獎作品的作者擔任講師，透過主題講座及跨域對談，分享漫畫創作歷程、題材發想、美學表現與實務經驗，並串聯全臺特色藝文場館、書店及漫畫相關場域辦理推廣活動，促進創作者與讀者交流，擴大臺灣原創漫畫之推廣觸及，展現臺灣漫畫多元且豐富的創作能量。"
     },
     {
       "id": "accu-2611280534111586650268",
@@ -7681,22 +7297,6 @@
       "description": "⋈ ⋈  NEVAEH 團員招募中  ⋈ ⋈ \n\n我們以舞台藝術投身公益、用生活藝術展現自我覺醒。\n2026 年，歡迎更多同好加入 NEVAEH，一起綻放妳的永續影響力！"
     },
     {
-      "id": "accu-2611200509401165351930",
-      "title": "2026/12/29（二）Canva × ChatGPT ｜打造 AI 內容資產工作術",
-      "category": "動漫電玩",
-      "startDate": "2026-12-29",
-      "endDate": "2026-12-29",
-      "location": "台灣台北市",
-      "address": "台灣台北市",
-      "district": "中正區",
-      "lat": 25.0324,
-      "lng": 121.5198,
-      "fee": "付費",
-      "url": "https://www.accupass.com/event/2611200509401165351930",
-      "source": "accupass",
-      "description": "AI 工具用了一堆，內容還是散落各處，改版、換版、跨部門對齊品牌，每次都要重新來一遍？「Canva × ChatGPT：打造 AI 內容資產工作術」用 2 小時的濃縮實作，由 Canva 官方推廣大使楊評任帶你把 ChatGPT、Canva 串成一條內容生產線。從拆解圖層、建立品牌範本，到一份資料表批次產出一個月的社群素材，讓你當天就能帶走一套可以重複使用的工作流程。"
-    },
-    {
       "id": "accu-2611251801291407129232",
       "title": "1226 (六)|創世設計所-新人類 | 社交x思辨x遊戲 |交朋友應該是一件好玩的事！",
       "category": "動漫電玩",
@@ -7711,6 +7311,22 @@
       "url": "https://www.accupass.com/event/2611251801291407129232",
       "source": "accupass",
       "description": "「為了你的理想，你願意付出多少代價？」 身為受邀參加「創世設計所」例行會議的設計師，你將協助設計以地球、人類文明為藍圖的【新人類】。你必須依據自己的想法創造新人類的規範，並獲得其他設計師的同意；若你的規則最受認同，你將有機會成為 新世界的【神】！ \n\n活動取向 \n遊戲性： ★ ★ ★ ★ ☆，4/5。\n社交性： ★ ★ ✬ ☆ ☆，2.5/5。 \n燒腦性： ★ ★ ★ ★ ☆，4/5。 \n本活動適"
+    },
+    {
+      "id": "accu-2612071609289450429850",
+      "title": "【下班後桌遊團｜02月場】運氣遊戲專場！龍山寺每週五晚上19:00｜桌遊骰子貓 DiceCat",
+      "category": "動漫電玩",
+      "startDate": "2027-02-12",
+      "endDate": "2027-02-26",
+      "location": "台灣台北市萬華區萬大路120號2樓",
+      "address": "台灣台北市萬華區萬大路120號2樓",
+      "district": "萬華區",
+      "lat": 25.0344,
+      "lng": 121.4997,
+      "fee": "付費",
+      "url": "https://www.accupass.com/event/2612071609289450429850",
+      "source": "accupass",
+      "description": "週五下班、週六週末晚上想找台北桌遊揪團聚會？由辦過超過 40 場活動、擁有超過 100 款熱門遊戲的桌遊骰子貓主辦，在公寓私宅獨立空間打造高質感的【週末桌遊派對夜】！活動精選高過100款各種類型的桌遊，心機陣營的《風聲、三國殺》、社交派對的《猜心俱樂部、估估畫畫》、故事與情境的《山中小屋、綠洲與洞天》以及策略燒腦的《神秘大地、兔子王國》等等，搭配專業團主手把手親切教學，新手友善絕不尷尬，享現場簡單"
     },
     {
       "id": "accu-2612061815182030662829",
@@ -7759,38 +7375,6 @@
       "url": "https://www.accupass.com/event/2611251806131739183083",
       "source": "accupass",
       "description": "「魔術的精隨便是轉移注意力，在還未察覺時死亡已沒入你的胸膛。」\n本次遊戲你將扮演神秘俱樂部的魔術師的徒弟，受到你那從未謀面的師傅邀請，來到俱樂部觀賞魔術圈內的表演，但在表演中途事情卻開始不受控制..."
-    },
-    {
-      "id": "accu-2611251756526810418120",
-      "title": "風聲迴響-不等價的報導|社交x推理|真人配音|",
-      "category": "動漫電玩",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "location": "台灣台北市7樓",
-      "address": "台灣台北市7樓, No. 36號館前路中正區",
-      "district": "中正區",
-      "lat": 25.0324,
-      "lng": 121.5198,
-      "fee": "付費",
-      "url": "https://www.accupass.com/event/2611251756526810418120",
-      "source": "accupass",
-      "description": "「謠言，就像風，一旦吹起，便無法收回。」\n\n你身為記者前往國會參與英雄戒指頒發的記者會，卻因為突如其來的事件，打斷了所有事情的發展。\n人們口中的「真相」，彼此矛盾；而「謠言」卻異常一致。\n越接近事發核心，你越分不清：你是在調查，還是正在被操縱。\n\n活動取向：\n遊戲性： ★ ★ ★ ☆ ☆，3/5。\n社交性： ★ ★  ★✬ ☆☆，3.5/5。\n燒腦性： ★ ★ ★ ★ ☆，4/5。\n本活動適合：喜"
-    },
-    {
-      "id": "accu-2611210309492109072998",
-      "title": "12/17(四)【猶太教節慶麵包】Challah 辮子麵包",
-      "category": "節慶",
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-17",
-      "location": "台灣台北市迪化街一段184號",
-      "address": "台灣台北市迪化街一段184號",
-      "district": "中正區",
-      "lat": 25.0324,
-      "lng": 121.5198,
-      "fee": "付費",
-      "url": "https://www.accupass.com/event/2611210309492109072998",
-      "source": "accupass",
-      "description": "Challah 一詞源自聖經中希伯來文，字根之意難以確定，最初有圓圈、空間之意。\n是一種傳統猶太麵包，只要有想慶祝、值得慶祝賀喜的時候，就會出現在餐桌上。\n原本是猶太人在安息日和節慶時會吃的麵包，特色是以三股編織而成，象徵著真理、和平、正義。\n上面撒上罌粟籽或芝麻等種子，象徵著摩西當年帶領族人出埃及時，在曠野生活中由天降下的恩賜食物。他的別名是\"Egg Bread\"由此可想見是一個香氣十足的麵包！"
     },
     {
       "id": "accu-2611190629052174542170",
@@ -7873,20 +7457,36 @@
       "description": "🎄 **耶誕 × 年底派對｜香氣靈感小聚**\n💡 耶誕送禮、跨年派對，如何用香氣創造驚喜？\n💡 天然精油、單體、香精怎麼選？\n🌿 一起試香、交流，探索節慶香氣新玩法！\n\n📍 **活動亮點**\n✔ 香材入門｜認識差異與選擇\n✔ 節慶應用｜送禮、派對、手作\n✔ 香氣Q&A｜創作與創業交流\n✔ 免費製作｜3mL專屬小香水\n\n🎯 **適合**｜香氛新手、講師、創業者、活動企劃\n🎁 **報名2"
     },
     {
-      "id": "accu-2612120544061598187390",
-      "title": "伊萊克斯生活美學 |花間微醺｜EP04 聖誕小花園 (開放個人及親子報名)",
-      "category": "體驗活動",
-      "startDate": "2026-12-23",
-      "endDate": "2026-12-23",
-      "location": "台灣台北市敦化南路一段138號 1樓",
-      "address": "台灣台北市敦化南路一段138號 1樓",
-      "district": "大安區",
-      "lat": 25.0264,
-      "lng": 121.5437,
+      "id": "accu-2610300521164094495080",
+      "title": "【聖誕限定】北歐童話聖誕吊飾",
+      "category": "節慶",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "location": "台灣台北市中山區南京東路一段15號4樓之一",
+      "address": "台灣台北市中山區南京東路一段15號4樓之一",
+      "district": "中山區",
+      "lat": 25.0634,
+      "lng": 121.5326,
       "fee": "付費",
-      "url": "https://www.accupass.com/event/2612120544061598187390",
+      "url": "https://www.accupass.com/event/2610300521164094495080",
       "source": "accupass",
-      "description": "【伊萊克斯美好生活體驗館｜花間微醺】\n本次活動由伊萊克斯與One More Fundation規劃舉辦，由One More Fundation主理人 Jessica順順，和你一起喝杯茶香檳（無酒精）、嚐嚐時令小料理，從今天的心情出發，挑選喜歡的花材與聖誕飾品，親手完成屬於自己的生活花藝。\n在伊萊克斯美好生活體驗館，讓料理、無酒精飲品與花，成為日常裡剛剛好的美好。呈現品牌所提倡的料理美學與生活風格。"
+      "description": "以星型藤圈、棉花、松果、不凋雪松與乾燥花材，親手製作北歐童話風格聖誕吊飾。挑選節慶裝飾與緞帶，為居家增添自然溫暖的聖誕風景。"
+    },
+    {
+      "id": "accu-2612100806065954275980",
+      "title": "青春期叛逆怎麼教",
+      "category": "體驗活動",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-15",
+      "location": "Taipei City",
+      "address": "",
+      "district": "中正區",
+      "lat": 25.0324,
+      "lng": 121.5198,
+      "fee": "付費",
+      "url": "https://www.accupass.com/event/2612100806065954275980",
+      "source": "accupass",
+      "description": "父母親在孩子青春期階段，\n經常碰觸到意想不到的擔憂、\n生氣、挫折、難過、不解…… \n您還在為這些事煩惱嗎？\n這埸演講葉老師將為您解碼\n～狂飆的青春期"
     },
     {
       "id": "accu-2611081459326020378200",
@@ -7917,22 +7517,6 @@
       "lng": 121.5198,
       "fee": "付費",
       "url": "https://www.accupass.com/event/2610080132298812335820",
-      "source": "accupass",
-      "description": "儀婷老師是薩提爾模式的帶領者也是實踐者，從原生家庭到自組家庭，都能運用薩提爾模式得宜。透過體驗，儀婷老師帶領學員將渴望中的資源導入，以正向與一致性投入家庭關係與親子教養，達到「愛的賽局」均衡。"
-    },
-    {
-      "id": "accu-2610080134041013220431",
-      "title": "李儀婷老師「愛的賽局理論」工作坊 - 家庭關係與親子教養-台北市(平日)",
-      "category": "體驗活動",
-      "startDate": "2027-12-09",
-      "endDate": "2027-12-10",
-      "location": "台灣台北市課前一周email通知或來信詢問",
-      "address": "台灣台北市課前一周email通知或來信詢問",
-      "district": "中正區",
-      "lat": 25.0324,
-      "lng": 121.5198,
-      "fee": "付費",
-      "url": "https://www.accupass.com/event/2610080134041013220431",
       "source": "accupass",
       "description": "儀婷老師是薩提爾模式的帶領者也是實踐者，從原生家庭到自組家庭，都能運用薩提爾模式得宜。透過體驗，儀婷老師帶領學員將渴望中的資源導入，以正向與一致性投入家庭關係與親子教養，達到「愛的賽局」均衡。"
     },
@@ -8001,11 +7585,11 @@
       "description": "如果能把毛孩最可愛的模樣收藏起來，你會選哪一個瞬間？是牠歪著頭看你的表情、慵懶睡覺的模樣，還是每次看到你回家時，開心迎接你的樣子？\n不需要專業繪畫基礎，只要準備好毛孩的照片，讓我們用蠟筆把這些可愛的瞬間畫下來！\nECHO PLAY with? 邀請 2D 美術設計師 Neita老師，帶大家一起體驗蠟筆寵物似顏繪創作。學習運用蠟筆的色彩搭配與繪畫技巧，將熟悉的毛孩形象轉化成充滿個人風格的插畫。"
     }
   ],
-  "total": 500,
+  "total": 474,
   "sources": {
-    "culture": 408,
+    "culture": 383,
     "gnn": 2,
-    "accupass": 90
+    "accupass": 89
   },
-  "collectedAt": "2026-12-13T07:24:31.711Z"
+  "collectedAt": "2026-12-14T07:28:45.194Z"
 }
